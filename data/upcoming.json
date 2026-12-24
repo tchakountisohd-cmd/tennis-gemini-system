@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2026-12-24T04:51:04.574179+00:00",
+  "retrieved_at_utc": "2026-12-24T05:20:40.023709+00:00",
   "source": "Live Tennis API",
   "status_requested": "upcoming",
   "data": {
@@ -40,7 +40,7 @@
             "itf_ranking": null,
             "name": "Yannis Batsabaken",
             "ranking": 2202,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 1,
             "ranking_status": "ranked",
@@ -126,7 +126,7 @@
             "itf_ranking": null,
             "name": "Franziska Sziedat",
             "ranking": 498,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 110,
             "ranking_status": "ranked",
@@ -152,7 +152,7 @@
             "itf_ranking": null,
             "name": "Mu Jie Tzeng",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.980792Z",
+            "ranking_checked_at": "2026-12-24T04:53:19.077186Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unverified",
@@ -173,7 +173,7 @@
         "tour": "itf",
         "tournament": "W35 Pune",
         "tournament_id": "15620",
-        "updated_at": "2026-12-24T04:49:03.663447Z"
+        "updated_at": "2026-12-24T05:20:04.383521Z"
       },
       {
         "court": "Court 1",
@@ -211,7 +211,7 @@
             "itf_ranking": null,
             "name": "Yuka Matsumoto",
             "ranking": 1337,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "down",
             "ranking_points": 7,
             "ranking_status": "ranked",
@@ -236,7 +236,7 @@
             "itf_ranking": null,
             "name": "Arina Arifullina",
             "ranking": 730,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 50,
             "ranking_status": "ranked",
@@ -257,7 +257,7 @@
         "tour": "itf",
         "tournament": "W35 Pune",
         "tournament_id": "15620",
-        "updated_at": "2026-12-24T04:49:03.615794Z"
+        "updated_at": "2026-12-24T05:20:04.338998Z"
       },
       {
         "court": "Court 2",
@@ -295,7 +295,7 @@
             "itf_ranking": null,
             "name": "Vaidehi Chaudhari",
             "ranking": 397,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 159,
             "ranking_status": "ranked",
@@ -320,7 +320,7 @@
             "itf_ranking": null,
             "name": "Zuzanna Kolonus",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -341,7 +341,7 @@
         "tour": "itf",
         "tournament": "W35 Pune",
         "tournament_id": "15620",
-        "updated_at": "2026-12-24T04:49:03.475251Z"
+        "updated_at": "2026-12-24T05:20:04.258692Z"
       },
       {
         "court": "Court D",
@@ -421,7 +421,7 @@
         "tour": "itf",
         "tournament": "M15 Bali 5",
         "tournament_id": "15621",
-        "updated_at": "2026-12-24T04:49:04.658048Z"
+        "updated_at": "2026-12-24T05:20:05.148759Z"
       },
       {
         "court": "Court 4",
@@ -458,7 +458,7 @@
             "itf_ranking": null,
             "name": "Reina Goto",
             "ranking": 509,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 107,
             "ranking_status": "ranked",
@@ -483,7 +483,7 @@
             "itf_ranking": null,
             "name": "Elina Nepliy",
             "ranking": 433,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 139,
             "ranking_status": "ranked",
@@ -504,87 +504,91 @@
         "tour": "itf",
         "tournament": "W35 Pune",
         "tournament_id": "15620",
-        "updated_at": "2026-12-24T04:49:03.548551Z"
+        "updated_at": "2026-12-24T05:20:04.298661Z"
       },
       {
-        "court": "Court E",
-        "created_at": "2026-12-23T10:31:46.597978Z",
-        "draw": "doubles",
+        "court": "Court 21",
+        "created_at": "2026-12-23T14:17:48.479432Z",
+        "draw": "singles",
         "event_status": null,
         "event_status_updated_at": null,
         "format": "BO3",
         "gender": "men",
         "has_analysis": false,
-        "has_market": false,
-        "id": 234768,
+        "has_market": true,
+        "id": 234810,
         "indoor": false,
-        "is_doubles": true,
+        "is_doubles": false,
         "is_qualifying": false,
         "live_at": null,
         "outcome": null,
         "players": {
           "p1": {
-            "archive_player_id": null,
+            "archive_player_id": 212070,
             "backhand": null,
-            "birthday": null,
-            "country": null,
+            "birthday": "2003-09-09",
+            "country": "iri",
             "data_completeness": {
-              "known": null,
-              "missing": [],
-              "note": "doubles team — per-player profile fields do not apply",
-              "of": null
+              "known": 3,
+              "missing": [
+                "backhand",
+                "hand"
+              ],
+              "of": 5
             },
             "hand": null,
-            "id": 49770,
-            "is_doubles_team": true,
+            "id": 2135,
+            "is_doubles_team": false,
             "itf_ranking": null,
-            "name": "Hao Sheng Koay / Pawit Sornlaksup",
-            "ranking": null,
-            "ranking_checked_at": null,
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": null,
+            "name": "Ali Yazdani",
+            "ranking": 832,
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
+            "ranking_movement": "up",
+            "ranking_points": 34,
+            "ranking_status": "ranked",
             "tour": "atp"
           },
           "p2": {
-            "archive_player_id": null,
+            "archive_player_id": 214627,
             "backhand": null,
-            "birthday": null,
-            "country": null,
+            "birthday": "2007-03-29",
+            "country": "usa",
             "data_completeness": {
-              "known": null,
-              "missing": [],
-              "note": "doubles team — per-player profile fields do not apply",
-              "of": null
+              "known": 3,
+              "missing": [
+                "backhand",
+                "hand"
+              ],
+              "of": 5
             },
             "hand": null,
-            "id": 49772,
-            "is_doubles_team": true,
+            "id": 5981,
+            "is_doubles_team": false,
             "itf_ranking": null,
-            "name": "Arjun Mehrotra / Mikal Statham",
-            "ranking": null,
-            "ranking_checked_at": null,
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": null,
+            "name": "Roman Sancilio",
+            "ranking": 1561,
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
+            "ranking_movement": "up",
+            "ranking_points": 4,
+            "ranking_status": "ranked",
             "tour": "atp"
           }
         },
         "result_restated_at": null,
         "result_version": 1,
-        "round": "M15 Bali 5 - Quarter-finals",
-        "round_code": "QF",
+        "round": "M15 Antalya 13 - 1/8-finals",
+        "round_code": "R16",
         "round_label": null,
-        "scheduled_time": "2026-12-24T06:00:00Z",
+        "scheduled_time": "2026-12-24T07:00:00Z",
         "score": null,
         "status": "upcoming",
-        "surface": "hard",
+        "surface": "clay",
         "tier": "itf_m15",
         "tier_source": "name",
         "tour": "itf",
-        "tournament": "M15 Bali 5",
-        "tournament_id": "15621",
-        "updated_at": "2026-12-24T04:49:04.492827Z"
+        "tournament": "M15 Antalya 13",
+        "tournament_id": "4125",
+        "updated_at": "2026-12-24T05:20:03.290719Z"
       },
       {
         "court": "Court F",
@@ -664,7 +668,7 @@
         "tour": "itf",
         "tournament": "M15 Bali 5",
         "tournament_id": "15621",
-        "updated_at": "2026-12-24T04:49:04.709585Z"
+        "updated_at": "2026-12-24T05:20:05.206082Z"
       },
       {
         "court": "Court 19",
@@ -702,7 +706,7 @@
             "itf_ranking": null,
             "name": "Sara Victoria Balan",
             "ranking": 739,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "down",
             "ranking_points": 49,
             "ranking_status": "ranked",
@@ -726,7 +730,7 @@
             "itf_ranking": null,
             "name": "Ustiniya Lekomtseva",
             "ranking": 955,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 24,
             "ranking_status": "ranked",
@@ -747,91 +751,7 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "4147",
-        "updated_at": "2026-12-24T04:49:03.760946Z"
-      },
-      {
-        "court": "Court 21",
-        "created_at": "2026-12-23T14:17:48.479432Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "men",
-        "has_analysis": false,
-        "has_market": true,
-        "id": 234810,
-        "indoor": false,
-        "is_doubles": false,
-        "is_qualifying": false,
-        "live_at": null,
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 212070,
-            "backhand": null,
-            "birthday": "2003-09-09",
-            "country": "iri",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 2135,
-            "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Ali Yazdani",
-            "ranking": 832,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
-            "ranking_movement": "up",
-            "ranking_points": 34,
-            "ranking_status": "ranked",
-            "tour": "atp"
-          },
-          "p2": {
-            "archive_player_id": 214627,
-            "backhand": null,
-            "birthday": "2007-03-29",
-            "country": "usa",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 5981,
-            "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Roman Sancilio",
-            "ranking": 1561,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
-            "ranking_movement": "up",
-            "ranking_points": 4,
-            "ranking_status": "ranked",
-            "tour": "atp"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": "M15 Antalya 13 - 1/8-finals",
-        "round_code": "R16",
-        "round_label": null,
-        "scheduled_time": "2026-12-24T07:00:00Z",
-        "score": null,
-        "status": "upcoming",
-        "surface": "clay",
-        "tier": "itf_m15",
-        "tier_source": "name",
-        "tour": "itf",
-        "tournament": "M15 Antalya 13",
-        "tournament_id": "4125",
-        "updated_at": "2026-12-24T04:49:00.887223Z"
+        "updated_at": "2026-12-24T05:20:04.499392Z"
       },
       {
         "court": "Court 1",
@@ -869,7 +789,7 @@
             "itf_ranking": null,
             "name": "Adelina Lacinova",
             "ranking": 711,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 55,
             "ranking_status": "ranked",
@@ -894,7 +814,7 @@
             "itf_ranking": null,
             "name": "Ekaterina Agureeva",
             "ranking": 1415,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 5,
             "ranking_status": "ranked",
@@ -915,7 +835,7 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "4147",
-        "updated_at": "2026-12-24T04:49:03.821119Z"
+        "updated_at": "2026-12-24T05:20:04.534637Z"
       },
       {
         "court": "Court 20",
@@ -950,7 +870,7 @@
             "itf_ranking": null,
             "name": "Filip Cristian Jianu",
             "ranking": 316,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 174,
             "ranking_status": "ranked",
@@ -975,7 +895,7 @@
             "itf_ranking": null,
             "name": "Aleksa Ciric",
             "ranking": 1116,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 15,
             "ranking_status": "ranked",
@@ -996,7 +916,7 @@
         "tour": "itf",
         "tournament": "M15 Antalya 13",
         "tournament_id": "4125",
-        "updated_at": "2026-12-24T04:49:00.845408Z"
+        "updated_at": "2026-12-24T05:20:03.253766Z"
       },
       {
         "court": "Court 5",
@@ -1034,7 +954,7 @@
             "itf_ranking": null,
             "name": "Anna Kartseva",
             "ranking": 1503,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 3,
             "ranking_status": "ranked",
@@ -1059,7 +979,7 @@
             "itf_ranking": null,
             "name": "Andreea Prisacariu",
             "ranking": 508,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 107,
             "ranking_status": "ranked",
@@ -1080,7 +1000,7 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "4147",
-        "updated_at": "2026-12-24T04:49:03.993979Z"
+        "updated_at": "2026-12-24T05:20:04.621994Z"
       },
       {
         "court": "Court 4",
@@ -1118,7 +1038,7 @@
             "itf_ranking": null,
             "name": "Laura Boehner",
             "ranking": 897,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 28,
             "ranking_status": "ranked",
@@ -1143,7 +1063,7 @@
             "itf_ranking": null,
             "name": "Lucie Pawlak",
             "ranking": 1057,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 17,
             "ranking_status": "ranked",
@@ -1164,7 +1084,7 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "4147",
-        "updated_at": "2026-12-24T04:49:03.935467Z"
+        "updated_at": "2026-12-24T05:20:04.580032Z"
       },
       {
         "court": "Court 3",
@@ -1202,7 +1122,7 @@
             "itf_ranking": null,
             "name": "Doga Turkmen",
             "ranking": 937,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 25,
             "ranking_status": "ranked",
@@ -1227,7 +1147,7 @@
             "itf_ranking": null,
             "name": "Beatris Spasova",
             "ranking": 934,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 26,
             "ranking_status": "ranked",
@@ -1248,7 +1168,7 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "4147",
-        "updated_at": "2026-12-24T04:49:04.068599Z"
+        "updated_at": "2026-12-24T05:20:04.669416Z"
       },
       {
         "court": "Court 2",
@@ -1285,7 +1205,7 @@
             "itf_ranking": null,
             "name": "Ilay Yoruk",
             "ranking": 712,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 55,
             "ranking_status": "ranked",
@@ -1311,7 +1231,7 @@
             "itf_ranking": null,
             "name": "Aya Akan",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -1332,7 +1252,7 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "4147",
-        "updated_at": "2026-12-24T04:49:03.722562Z"
+        "updated_at": "2026-12-24T05:20:04.442448Z"
       },
       {
         "court": "Court 3",
@@ -1412,11 +1332,11 @@
         "tour": "itf",
         "tournament": "W35 Pune",
         "tournament_id": "15622",
-        "updated_at": "2026-12-24T04:49:05.092854Z"
+        "updated_at": "2026-12-24T05:20:05.560830Z"
       },
       {
-        "court": "Court 5",
-        "created_at": "2026-12-23T14:17:48.235224Z",
+        "court": "Court 4",
+        "created_at": "2026-12-23T14:17:48.159713Z",
         "draw": "singles",
         "event_status": null,
         "event_status_updated_at": null,
@@ -1424,7 +1344,7 @@
         "gender": "men",
         "has_analysis": false,
         "has_market": true,
-        "id": 234807,
+        "id": 234806,
         "indoor": false,
         "is_doubles": false,
         "is_qualifying": false,
@@ -1432,32 +1352,34 @@
         "outcome": null,
         "players": {
           "p1": {
-            "archive_player_id": null,
-            "backhand": 2,
-            "birthday": "1999-03-18",
-            "country": "ukr",
+            "archive_player_id": 213905,
+            "backhand": null,
+            "birthday": "2006-07-15",
+            "country": "rus",
             "data_completeness": {
-              "known": 5,
-              "missing": [],
+              "known": 4,
+              "missing": [
+                "backhand"
+              ],
               "of": 5
             },
             "hand": "R",
-            "id": 2001,
+            "id": 2248,
             "is_doubles_team": false,
             "itf_ranking": null,
-            "name": "Nikita Mashtakov",
-            "ranking": 428,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
-            "ranking_movement": "down",
-            "ranking_points": 117,
+            "name": "Daniil Stepanov",
+            "ranking": 2122,
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
+            "ranking_movement": "up",
+            "ranking_points": 1,
             "ranking_status": "ranked",
             "tour": "atp"
           },
           "p2": {
-            "archive_player_id": 213616,
+            "archive_player_id": 212503,
             "backhand": null,
-            "birthday": "2006-11-11",
-            "country": "ger",
+            "birthday": "2002-09-24",
+            "country": "ita",
             "data_completeness": {
               "known": 2,
               "missing": [
@@ -1468,12 +1390,12 @@
               "of": 5
             },
             "hand": null,
-            "id": 12276,
+            "id": 10320,
             "is_doubles_team": false,
             "itf_ranking": null,
-            "name": "Raffael Gasanov",
+            "name": "Riccardo Di Vita",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -1494,7 +1416,7 @@
         "tour": "itf",
         "tournament": "M15 Antalya 13",
         "tournament_id": "4125",
-        "updated_at": "2026-12-24T04:49:00.926503Z"
+        "updated_at": "2026-12-24T05:20:03.598096Z"
       },
       {
         "court": "Court 2",
@@ -1532,7 +1454,7 @@
             "itf_ranking": null,
             "name": "Duru Soke",
             "ranking": 722,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 52,
             "ranking_status": "ranked",
@@ -1558,7 +1480,7 @@
             "itf_ranking": null,
             "name": "Nehir Dogan",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -1579,7 +1501,7 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "4147",
-        "updated_at": "2026-12-24T04:49:04.125616Z"
+        "updated_at": "2026-12-24T05:20:04.708637Z"
       },
       {
         "court": "Court 21",
@@ -1614,7 +1536,7 @@
             "itf_ranking": null,
             "name": "Dmitry Popko",
             "ranking": 453,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 108,
             "ranking_status": "ranked",
@@ -1639,7 +1561,7 @@
             "itf_ranking": null,
             "name": "Alexander Wagner",
             "ranking": 1121,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "down",
             "ranking_points": 15,
             "ranking_status": "ranked",
@@ -1660,7 +1582,7 @@
         "tour": "itf",
         "tournament": "M15 Antalya 13",
         "tournament_id": "4125",
-        "updated_at": "2026-12-24T04:49:01.048225Z"
+        "updated_at": "2026-12-24T05:20:03.512339Z"
       },
       {
         "court": "Court 20",
@@ -1698,7 +1620,7 @@
             "itf_ranking": null,
             "name": "Gokberk Saritas",
             "ranking": 2313,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "down",
             "ranking_points": 1,
             "ranking_status": "ranked",
@@ -1723,7 +1645,7 @@
             "itf_ranking": null,
             "name": "Heorhii Shylov",
             "ranking": 1138,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 14,
             "ranking_status": "ranked",
@@ -1744,7 +1666,7 @@
         "tour": "itf",
         "tournament": "M15 Antalya 13",
         "tournament_id": "4125",
-        "updated_at": "2026-12-24T04:49:01.094105Z"
+        "updated_at": "2026-12-24T05:20:03.557360Z"
       },
       {
         "court": "Court 19",
@@ -1782,7 +1704,7 @@
             "itf_ranking": null,
             "name": "Valeria Garnevska",
             "ranking": 1050,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 18,
             "ranking_status": "ranked",
@@ -1807,7 +1729,7 @@
             "itf_ranking": null,
             "name": "Anna Snigireva",
             "ranking": 633,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 72,
             "ranking_status": "ranked",
@@ -1828,11 +1750,11 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "4147",
-        "updated_at": "2026-12-24T04:49:04.164438Z"
+        "updated_at": "2026-12-24T05:20:04.751816Z"
       },
       {
-        "court": "Court 4",
-        "created_at": "2026-12-23T14:17:48.159713Z",
+        "court": "Court 5",
+        "created_at": "2026-12-23T14:17:48.235224Z",
         "draw": "singles",
         "event_status": null,
         "event_status_updated_at": null,
@@ -1840,7 +1762,7 @@
         "gender": "men",
         "has_analysis": false,
         "has_market": true,
-        "id": 234806,
+        "id": 234807,
         "indoor": false,
         "is_doubles": false,
         "is_qualifying": false,
@@ -1848,34 +1770,32 @@
         "outcome": null,
         "players": {
           "p1": {
-            "archive_player_id": 213905,
-            "backhand": null,
-            "birthday": "2006-07-15",
-            "country": "rus",
+            "archive_player_id": null,
+            "backhand": 2,
+            "birthday": "1999-03-18",
+            "country": "ukr",
             "data_completeness": {
-              "known": 4,
-              "missing": [
-                "backhand"
-              ],
+              "known": 5,
+              "missing": [],
               "of": 5
             },
             "hand": "R",
-            "id": 2248,
+            "id": 2001,
             "is_doubles_team": false,
             "itf_ranking": null,
-            "name": "Daniil Stepanov",
-            "ranking": 2122,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
-            "ranking_movement": "up",
-            "ranking_points": 1,
+            "name": "Nikita Mashtakov",
+            "ranking": 428,
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
+            "ranking_movement": "down",
+            "ranking_points": 117,
             "ranking_status": "ranked",
             "tour": "atp"
           },
           "p2": {
-            "archive_player_id": 212503,
+            "archive_player_id": 213616,
             "backhand": null,
-            "birthday": "2002-09-24",
-            "country": "ita",
+            "birthday": "2006-11-11",
+            "country": "ger",
             "data_completeness": {
               "known": 2,
               "missing": [
@@ -1886,12 +1806,12 @@
               "of": 5
             },
             "hand": null,
-            "id": 10320,
+            "id": 12276,
             "is_doubles_team": false,
             "itf_ranking": null,
-            "name": "Riccardo Di Vita",
+            "name": "Raffael Gasanov",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -1912,7 +1832,7 @@
         "tour": "itf",
         "tournament": "M15 Antalya 13",
         "tournament_id": "4125",
-        "updated_at": "2026-12-24T04:49:01.134012Z"
+        "updated_at": "2026-12-24T05:20:03.337350Z"
       },
       {
         "court": "Court 4",
@@ -1949,7 +1869,7 @@
             "itf_ranking": null,
             "name": "Volodymyr Iakubenko",
             "ranking": 778,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 40,
             "ranking_status": "ranked",
@@ -1975,7 +1895,7 @@
             "itf_ranking": null,
             "name": "Tim Ritzer",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -1996,7 +1916,7 @@
         "tour": "itf",
         "tournament": "M15 Monastir 45",
         "tournament_id": "4957",
-        "updated_at": "2026-12-24T04:49:00.262925Z"
+        "updated_at": "2026-12-24T05:20:02.627993Z"
       },
       {
         "court": "Court 6",
@@ -2034,7 +1954,7 @@
             "itf_ranking": null,
             "name": "Valeriia Artemeva",
             "ranking": 750,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 48,
             "ranking_status": "ranked",
@@ -2059,7 +1979,7 @@
             "itf_ranking": null,
             "name": "Dominika Podhajecka",
             "ranking": 1085,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 16,
             "ranking_status": "ranked",
@@ -2074,10 +1994,10 @@
         "scheduled_time": "2026-12-24T08:30:00Z",
         "score": {
           "accepted_at": "2026-12-23T11:38:04.452049Z",
-          "age_seconds": 61980,
+          "age_seconds": 63755,
           "changing_sources_count": 0,
           "corroborated": true,
-          "corroborated_age_seconds": 40,
+          "corroborated_age_seconds": 50,
           "deciding_match_tiebreak_next": false,
           "deciding_set": {
             "basis": "inferred",
@@ -2094,7 +2014,7 @@
             ]
           ],
           "is_tiebreak": false,
-          "observed_age_seconds": 40,
+          "observed_age_seconds": 50,
           "origin": "observed",
           "points": [
             "40",
@@ -2118,7 +2038,7 @@
         "tour": "itf",
         "tournament": "W15 Monastir 37",
         "tournament_id": "4635",
-        "updated_at": "2026-12-24T04:49:01.326045Z"
+        "updated_at": "2026-12-24T05:20:03.781064Z"
       },
       {
         "court": "Court 1",
@@ -2156,7 +2076,7 @@
             "itf_ranking": null,
             "name": "Arda Azkara",
             "ranking": 774,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 40,
             "ranking_status": "ranked",
@@ -2181,7 +2101,7 @@
             "itf_ranking": null,
             "name": "Alexander Gschiel",
             "ranking": 1906,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 2,
             "ranking_status": "ranked",
@@ -2202,7 +2122,7 @@
         "tour": "itf",
         "tournament": "M15 Antalya 13",
         "tournament_id": "4125",
-        "updated_at": "2026-12-24T04:49:00.966761Z"
+        "updated_at": "2026-12-24T05:20:03.393899Z"
       },
       {
         "court": "Court 3",
@@ -2240,7 +2160,7 @@
             "itf_ranking": null,
             "name": "Matteo Mura",
             "ranking": 2202,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 1,
             "ranking_status": "ranked",
@@ -2264,7 +2184,7 @@
             "itf_ranking": null,
             "name": "Dragos Nicolae Madaras",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.980792Z",
+            "ranking_checked_at": "2026-12-24T04:53:19.077186Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unverified",
@@ -2285,7 +2205,7 @@
         "tour": "itf",
         "tournament": "M15 Antalya 13",
         "tournament_id": "4125",
-        "updated_at": "2026-12-24T04:49:01.003349Z"
+        "updated_at": "2026-12-24T05:20:03.458332Z"
       },
       {
         "court": "Court 4",
@@ -2365,7 +2285,7 @@
         "tour": "itf",
         "tournament": "W35 Pune",
         "tournament_id": "15622",
-        "updated_at": "2026-12-24T04:49:05.230123Z"
+        "updated_at": "2026-12-24T05:20:05.647181Z"
       },
       {
         "court": "Court 1",
@@ -2445,7 +2365,7 @@
         "tour": "itf",
         "tournament": "W35 Pune",
         "tournament_id": "15622",
-        "updated_at": "2026-12-24T04:49:05.179167Z"
+        "updated_at": "2026-12-24T05:20:05.606347Z"
       },
       {
         "court": "Court 3",
@@ -2525,7 +2445,7 @@
         "tour": "itf",
         "tournament": "W35 Pune",
         "tournament_id": "15622",
-        "updated_at": "2026-12-24T04:49:05.023755Z"
+        "updated_at": "2026-12-24T05:20:05.515573Z"
       },
       {
         "court": "Court 8",
@@ -2563,7 +2483,7 @@
             "itf_ranking": null,
             "name": "Aya El Sayed",
             "ranking": 830,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 36,
             "ranking_status": "ranked",
@@ -2589,7 +2509,7 @@
             "itf_ranking": null,
             "name": "Jiyun Oh",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -2610,7 +2530,7 @@
         "tour": "itf",
         "tournament": "W15 Monastir 37",
         "tournament_id": "4635",
-        "updated_at": "2026-12-24T04:49:01.754583Z"
+        "updated_at": "2026-12-24T05:20:04.019053Z"
       },
       {
         "court": "Court 5",
@@ -2645,7 +2565,7 @@
             "itf_ranking": null,
             "name": "Samir Hamza Reguig",
             "ranking": 716,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "down",
             "ranking_points": 47,
             "ranking_status": "ranked",
@@ -2670,7 +2590,7 @@
             "itf_ranking": null,
             "name": "Ruslan Serazhetdinov",
             "ranking": 2258,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 1,
             "ranking_status": "ranked",
@@ -2691,7 +2611,7 @@
         "tour": "itf",
         "tournament": "M15 Monastir 45",
         "tournament_id": "4957",
-        "updated_at": "2026-12-24T04:49:00.310863Z"
+        "updated_at": "2026-12-24T05:20:02.680695Z"
       },
       {
         "court": "Court 3",
@@ -2729,7 +2649,7 @@
             "itf_ranking": null,
             "name": "Tian Jialin",
             "ranking": 658,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 65,
             "ranking_status": "ranked",
@@ -2755,7 +2675,7 @@
             "itf_ranking": null,
             "name": "Jaimee Collinson",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -2776,7 +2696,7 @@
         "tour": "itf",
         "tournament": "W15 Monastir 37",
         "tournament_id": "4635",
-        "updated_at": "2026-12-24T04:49:01.585113Z"
+        "updated_at": "2026-12-24T05:20:03.969817Z"
       },
       {
         "court": "Court 2",
@@ -2814,7 +2734,7 @@
             "itf_ranking": null,
             "name": "Sophia Biolay",
             "ranking": 864,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 33,
             "ranking_status": "ranked",
@@ -2840,7 +2760,7 @@
             "itf_ranking": null,
             "name": "Selima Bendhia",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -2861,7 +2781,7 @@
         "tour": "itf",
         "tournament": "W15 Monastir 37",
         "tournament_id": "4635",
-        "updated_at": "2026-12-24T04:49:01.414964Z"
+        "updated_at": "2026-12-24T05:20:03.872666Z"
       },
       {
         "court": "Court 19",
@@ -2941,7 +2861,7 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "5504",
-        "updated_at": "2026-12-24T04:49:05.269940Z"
+        "updated_at": "2026-12-24T05:20:05.679737Z"
       },
       {
         "court": "Court 6",
@@ -2978,7 +2898,7 @@
             "itf_ranking": null,
             "name": "Mohamed Ali Abibsi",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.980792Z",
+            "ranking_checked_at": "2026-12-24T04:53:19.077186Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unverified",
@@ -3003,7 +2923,7 @@
             "itf_ranking": null,
             "name": "Kylian Collignon",
             "ranking": 1929,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 2,
             "ranking_status": "ranked",
@@ -3024,7 +2944,7 @@
         "tour": "itf",
         "tournament": "M15 Monastir 45",
         "tournament_id": "4957",
-        "updated_at": "2026-12-24T04:49:00.077907Z"
+        "updated_at": "2026-12-24T05:20:02.478581Z"
       },
       {
         "court": "Court 1",
@@ -3104,7 +3024,7 @@
         "tour": "itf",
         "tournament": "M15 Antalya 13",
         "tournament_id": "5503",
-        "updated_at": "2026-12-24T04:49:04.858502Z"
+        "updated_at": "2026-12-24T05:20:05.360881Z"
       },
       {
         "court": "Center Court",
@@ -3142,7 +3062,7 @@
             "itf_ranking": null,
             "name": "Meriem Ben Ezzedine",
             "ranking": 1337,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "down",
             "ranking_points": 7,
             "ranking_status": "ranked",
@@ -3167,7 +3087,7 @@
             "itf_ranking": null,
             "name": "Georgina Hays",
             "ranking": 1230,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 10,
             "ranking_status": "ranked",
@@ -3188,7 +3108,7 @@
         "tour": "itf",
         "tournament": "W15 Monastir 37",
         "tournament_id": "4635",
-        "updated_at": "2026-12-24T04:49:01.469734Z"
+        "updated_at": "2026-12-24T05:20:03.917709Z"
       },
       {
         "court": "Court 1",
@@ -3226,7 +3146,7 @@
             "itf_ranking": null,
             "name": "Sana Garakani",
             "ranking": 1455,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 4,
             "ranking_status": "ranked",
@@ -3252,7 +3172,7 @@
             "itf_ranking": null,
             "name": "Sarah Boussaffir",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -3273,7 +3193,7 @@
         "tour": "itf",
         "tournament": "W15 Monastir 37",
         "tournament_id": "4635",
-        "updated_at": "2026-12-24T04:49:01.923581Z"
+        "updated_at": "2026-12-24T05:20:04.050111Z"
       },
       {
         "court": null,
@@ -3308,7 +3228,7 @@
             "itf_ranking": null,
             "name": "Petr Nesterov",
             "ranking": 291,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 196,
             "ranking_status": "ranked",
@@ -3333,7 +3253,7 @@
             "itf_ranking": null,
             "name": "Yannis Batsabaken",
             "ranking": 2202,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 1,
             "ranking_status": "ranked",
@@ -3354,7 +3274,7 @@
         "tour": "itf",
         "tournament": "M15 Monastir 45",
         "tournament_id": "4957",
-        "updated_at": "2026-12-24T04:49:00.182752Z"
+        "updated_at": "2026-12-24T05:20:02.582536Z"
       },
       {
         "court": "Court 3",
@@ -3434,7 +3354,7 @@
         "tour": "itf",
         "tournament": "M15 Antalya 13",
         "tournament_id": "5503",
-        "updated_at": "2026-12-24T04:49:04.979192Z"
+        "updated_at": "2026-12-24T05:20:05.471419Z"
       },
       {
         "court": "Court 5",
@@ -3514,7 +3434,7 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "5504",
-        "updated_at": "2026-12-24T04:49:05.320937Z"
+        "updated_at": "2026-12-24T05:20:05.713838Z"
       },
       {
         "court": "Court 20",
@@ -3594,7 +3514,7 @@
         "tour": "itf",
         "tournament": "M15 Antalya 13",
         "tournament_id": "5503",
-        "updated_at": "2026-12-24T04:49:04.810525Z"
+        "updated_at": "2026-12-24T05:20:05.307330Z"
       },
       {
         "court": "Court 2",
@@ -3674,7 +3594,7 @@
         "tour": "itf",
         "tournament": "M15 Antalya 13",
         "tournament_id": "5503",
-        "updated_at": "2026-12-24T04:49:04.919543Z"
+        "updated_at": "2026-12-24T05:20:05.426845Z"
       },
       {
         "court": "Center Court",
@@ -3712,7 +3632,7 @@
             "itf_ranking": null,
             "name": "Amir Omarkhanov",
             "ranking": 737,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 44,
             "ranking_status": "ranked",
@@ -3737,7 +3657,7 @@
             "itf_ranking": null,
             "name": "Remy Dugardin",
             "ranking": 1262,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "down",
             "ranking_points": 10,
             "ranking_status": "ranked",
@@ -3758,7 +3678,7 @@
         "tour": "itf",
         "tournament": "M15 Monastir 45",
         "tournament_id": "4957",
-        "updated_at": "2026-12-24T04:49:01.234083Z"
+        "updated_at": "2026-12-24T05:20:03.687606Z"
       },
       {
         "court": "Court 6",
@@ -3796,7 +3716,7 @@
             "itf_ranking": null,
             "name": "Ada Kumru",
             "ranking": 792,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 40,
             "ranking_status": "ranked",
@@ -3821,7 +3741,7 @@
             "itf_ranking": null,
             "name": "Alexia-Shara Iancu",
             "ranking": 1415,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 5,
             "ranking_status": "ranked",
@@ -3842,7 +3762,7 @@
         "tour": "itf",
         "tournament": "W15 Monastir 37",
         "tournament_id": "4635",
-        "updated_at": "2026-12-24T04:49:04.278601Z"
+        "updated_at": "2026-12-24T05:20:04.862593Z"
       },
       {
         "court": "Court 5",
@@ -3880,7 +3800,7 @@
             "itf_ranking": null,
             "name": "Gala Ivanovic",
             "ranking": 919,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 27,
             "ranking_status": "ranked",
@@ -3905,7 +3825,7 @@
             "itf_ranking": null,
             "name": "Selina Dal",
             "ranking": 820,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 37,
             "ranking_status": "ranked",
@@ -3926,7 +3846,7 @@
         "tour": "itf",
         "tournament": "W15 Monastir 37",
         "tournament_id": "4635",
-        "updated_at": "2026-12-24T04:49:04.217361Z"
+        "updated_at": "2026-12-24T05:20:04.818007Z"
       },
       {
         "court": "Court 1",
@@ -4006,7 +3926,7 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "5504",
-        "updated_at": "2026-12-24T04:49:05.358713Z"
+        "updated_at": "2026-12-24T05:20:05.754769Z"
       },
       {
         "court": "Court 2",
@@ -4044,7 +3964,7 @@
             "itf_ranking": null,
             "name": "Yiru Chen",
             "ranking": 1240,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 10,
             "ranking_status": "ranked",
@@ -4069,7 +3989,7 @@
             "itf_ranking": null,
             "name": "Ma RuoXi",
             "ranking": 1150,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 13,
             "ranking_status": "ranked",
@@ -4090,7 +4010,7 @@
         "tour": "itf",
         "tournament": "W15 Monastir 37",
         "tournament_id": "4635",
-        "updated_at": "2026-12-24T04:49:04.332041Z"
+        "updated_at": "2026-12-24T05:20:04.926249Z"
       },
       {
         "court": "Court 4",
@@ -4128,7 +4048,7 @@
             "itf_ranking": null,
             "name": "Sapfo Sakellaridi",
             "ranking": 459,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 125,
             "ranking_status": "ranked",
@@ -4152,7 +4072,7 @@
             "itf_ranking": null,
             "name": "Amarni Banks",
             "ranking": 1259,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 9,
             "ranking_status": "ranked",
@@ -4173,7 +4093,7 @@
         "tour": "itf",
         "tournament": "W15 Monastir 37",
         "tournament_id": "4635",
-        "updated_at": "2026-12-24T04:49:04.374894Z"
+        "updated_at": "2026-12-24T05:20:04.993065Z"
       },
       {
         "court": "Court 7",
@@ -4211,7 +4131,7 @@
             "itf_ranking": null,
             "name": "Sydney Zick",
             "ranking": 1097,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 16,
             "ranking_status": "ranked",
@@ -4236,7 +4156,7 @@
             "itf_ranking": null,
             "name": "Roan Jones",
             "ranking": 1018,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 20,
             "ranking_status": "ranked",
@@ -4257,7 +4177,7 @@
         "tour": "itf",
         "tournament": "M15 Monastir 45",
         "tournament_id": "4957",
-        "updated_at": "2026-12-24T04:49:01.195590Z"
+        "updated_at": "2026-12-24T05:20:03.645728Z"
       },
       {
         "court": "Court 2",
@@ -4337,7 +4257,7 @@
         "tour": "itf",
         "tournament": "W15 Antalya 13",
         "tournament_id": "5504",
-        "updated_at": "2026-12-24T04:49:05.413750Z"
+        "updated_at": "2026-12-24T05:20:05.790075Z"
       },
       {
         "court": "Court 1",
@@ -4374,7 +4294,7 @@
             "itf_ranking": null,
             "name": "Tomasz Berkieta",
             "ranking": 674,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "up",
             "ranking_points": 52,
             "ranking_status": "ranked",
@@ -4400,7 +4320,7 @@
             "itf_ranking": null,
             "name": "Mark Tsetlin",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -4421,7 +4341,7 @@
         "tour": "itf",
         "tournament": "M15 Monastir 45",
         "tournament_id": "4957",
-        "updated_at": "2026-12-24T04:49:00.355369Z"
+        "updated_at": "2026-12-24T05:20:02.735700Z"
       },
       {
         "court": "Court 3",
@@ -4456,7 +4376,7 @@
             "itf_ranking": null,
             "name": "Kris Van Wyk",
             "ranking": 833,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": "down",
             "ranking_points": 34,
             "ranking_status": "ranked",
@@ -4482,7 +4402,7 @@
             "itf_ranking": null,
             "name": "Hugo Maurice",
             "ranking": null,
-            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_checked_at": "2026-12-24T04:53:18.914098Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -4503,7 +4423,7 @@
         "tour": "itf",
         "tournament": "M15 Monastir 45",
         "tournament_id": "4957",
-        "updated_at": "2026-12-24T04:49:00.403059Z"
+        "updated_at": "2026-12-24T05:20:02.783667Z"
       },
       {
         "court": "Court 8",
@@ -4583,7 +4503,7 @@
         "tour": "itf",
         "tournament": "W15 Monastir 37",
         "tournament_id": "8163",
-        "updated_at": "2026-12-24T04:49:05.478041Z"
+        "updated_at": "2026-12-24T05:20:05.842361Z"
       },
       {
         "court": "Court 7",
@@ -4663,7 +4583,7 @@
         "tour": "itf",
         "tournament": "M15 Monastir 45",
         "tournament_id": "5032",
-        "updated_at": "2026-12-24T04:49:04.762384Z"
+        "updated_at": "2026-12-24T05:20:05.257860Z"
       },
       {
         "court": null,
@@ -4743,7 +4663,7 @@
         "tour": null,
         "tournament": "Six Kings Slam",
         "tournament_id": "11852",
-        "updated_at": "2026-12-24T04:49:05.529970Z"
+        "updated_at": "2026-12-24T05:20:05.882319Z"
       },
       {
         "court": null,
@@ -4823,15 +4743,15 @@
         "tour": null,
         "tournament": "Six Kings Slam",
         "tournament_id": "11852",
-        "updated_at": "2026-12-24T04:49:05.584494Z"
+        "updated_at": "2026-12-24T05:20:05.921680Z"
       }
     ],
     "meta": {
-      "count": 58,
+      "count": 57,
       "has_more": false,
       "limit": 200,
       "offset": 0,
-      "total": 58
+      "total": 57
     }
   }
 }
