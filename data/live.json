@@ -1,0 +1,1105 @@
+{
+  "retrieved_at_utc": "2026-12-24T04:33:25.039119+00:00",
+  "source": "Live Tennis API",
+  "status_requested": "live",
+  "data": {
+    "data": [
+      {
+        "court": null,
+        "created_at": "2026-12-24T03:05:42.874844Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": false,
+        "id": 234820,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2026-12-24T03:05:42.873988Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "2010-08-22",
+            "country": "jpn",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 41768,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Kodai ABE",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "jpn",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 49716,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Haruki Okude",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-24T04:23:18.980792Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unverified",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Quarterfinals",
+        "round_code": "QF",
+        "round_label": null,
+        "scheduled_time": "2026-12-24T02:15:00Z",
+        "score": {
+          "accepted_at": "2026-12-24T04:32:32.021692Z",
+          "age_seconds": 52,
+          "changing_sources_count": 2,
+          "corroborated": true,
+          "corroborated_age_seconds": 27,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              7,
+              3
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 1,
+          "origin": "observed",
+          "points": [
+            "0",
+            "0"
+          ],
+          "received_at": "2026-12-24T04:32:31.922403Z",
+          "sequence": 23,
+          "server": 2,
+          "sets": [
+            1,
+            0
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-24T04:33:22.946928Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Hyogo Men 03, 13-16 Playoff",
+        "tournament_id": null,
+        "updated_at": "2026-12-24T04:28:12.102659Z"
+      },
+      {
+        "court": null,
+        "created_at": "2026-12-24T03:05:42.981745Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": true,
+        "has_market": true,
+        "id": 234821,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2026-12-24T03:05:42.980706Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 214509,
+            "backhand": null,
+            "birthday": "2005-08-01",
+            "country": "jpn",
+            "data_completeness": {
+              "known": 4,
+              "missing": [
+                "backhand"
+              ],
+              "of": 5
+            },
+            "hand": "R",
+            "id": 2055,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Natsuki Yamamoto",
+            "ranking": 2293,
+            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_movement": "up",
+            "ranking_points": 1,
+            "ranking_status": "ranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "jpn",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 30483,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Kotaro Mochizuki",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-24T04:23:18.980792Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unverified",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Quarterfinals",
+        "round_code": "QF",
+        "round_label": null,
+        "scheduled_time": "2026-12-24T03:00:00Z",
+        "score": {
+          "accepted_at": "2026-12-24T04:32:48.179387Z",
+          "age_seconds": 36,
+          "changing_sources_count": 1,
+          "corroborated": true,
+          "corroborated_age_seconds": 1,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              4,
+              5
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 1,
+          "origin": "observed",
+          "points": [
+            "0",
+            "30"
+          ],
+          "received_at": "2026-12-24T04:32:48.086357Z",
+          "sequence": 93,
+          "server": 2,
+          "sets": [
+            0,
+            1
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-24T04:33:21.367120Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Hyogo Men 03, 13-16 Playoff",
+        "tournament_id": null,
+        "updated_at": "2026-12-24T04:28:12.115086Z"
+      },
+      {
+        "court": null,
+        "created_at": "2026-12-24T04:07:41.242649Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "women",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 234823,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2026-12-24T04:07:41.241548Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 266902,
+            "backhand": null,
+            "birthday": "2006-04-07",
+            "country": "ita",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 28248,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Alice Pesci",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "wta"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "2008-10-13",
+            "country": "jpn",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 49720,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Riko Ueda",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-24T04:23:18.980792Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unverified",
+            "tour": "wta"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Quarterfinals",
+        "round_code": "QF",
+        "round_label": null,
+        "scheduled_time": "2026-12-24T03:10:00Z",
+        "score": {
+          "accepted_at": "2026-12-24T04:29:02.458025Z",
+          "age_seconds": 262,
+          "changing_sources_count": 1,
+          "corroborated": true,
+          "corroborated_age_seconds": 1,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              1
+            ],
+            [
+              4
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 1,
+          "origin": "observed",
+          "points": [
+            "0",
+            "0"
+          ],
+          "received_at": "2026-12-24T04:28:57.004489Z",
+          "sequence": 7,
+          "server": 1,
+          "sets": [
+            0,
+            0
+          ],
+          "sources_count": 2,
+          "stale": true,
+          "timestamp": "2026-12-24T04:32:56.905010Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Hyogo Women 02, 13-16 Playoff",
+        "tournament_id": null,
+        "updated_at": "2026-12-24T04:28:12.166161Z"
+      },
+      {
+        "court": null,
+        "created_at": "2026-12-24T03:47:05.482241Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 234822,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2026-12-24T03:47:05.481447Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "2005-11-17",
+            "country": "jpn",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 11850,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Hiiro Sakamoto",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "2009-05-01",
+            "country": "jpn",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 31903,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Koyu Yanagi",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Semifinals",
+        "round_code": "SF",
+        "round_label": null,
+        "scheduled_time": "2026-12-24T03:15:00Z",
+        "score": {
+          "accepted_at": "2026-12-24T04:31:21.467544Z",
+          "age_seconds": 123,
+          "changing_sources_count": 1,
+          "corroborated": true,
+          "corroborated_age_seconds": 27,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 1,
+          "origin": "observed",
+          "points": [
+            "15",
+            "30"
+          ],
+          "received_at": "2026-12-24T04:31:21.287969Z",
+          "sequence": 12,
+          "server": 2,
+          "sets": [
+            0,
+            0
+          ],
+          "sources_count": 2,
+          "stale": true,
+          "timestamp": "2026-12-24T04:33:22.946106Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Hyogo Men 03, 9-12 Playoff",
+        "tournament_id": null,
+        "updated_at": "2026-12-24T04:28:12.146522Z"
+      },
+      {
+        "court": "Court D",
+        "created_at": "2026-12-23T10:31:45.925580Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 234762,
+        "indoor": false,
+        "is_doubles": false,
+        "is_qualifying": false,
+        "live_at": "2026-12-24T04:10:27.219925Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 212275,
+            "backhand": null,
+            "birthday": "2008-07-05",
+            "country": "ned",
+            "data_completeness": {
+              "known": 4,
+              "missing": [
+                "backhand"
+              ],
+              "of": 5
+            },
+            "hand": "R",
+            "id": 2191,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Thijs Boogaard",
+            "ranking": 463,
+            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_movement": "down",
+            "ranking_points": 104,
+            "ranking_status": "ranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": 212630,
+            "backhand": null,
+            "birthday": "2006-01-26",
+            "country": "ger",
+            "data_completeness": {
+              "known": 3,
+              "missing": [
+                "backhand",
+                "hand"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 2201,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Aaron Funk",
+            "ranking": 732,
+            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_movement": "down",
+            "ranking_points": 45,
+            "ranking_status": "ranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "M15 Bali 5 - 1/8-finals",
+        "round_code": "R16",
+        "round_label": null,
+        "scheduled_time": "2026-12-24T04:00:00Z",
+        "score": {
+          "accepted_at": "2026-12-24T04:33:10.313309Z",
+          "age_seconds": 14,
+          "changing_sources_count": 1,
+          "corroborated": true,
+          "corroborated_age_seconds": 5,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "inferred",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 5,
+          "origin": "observed",
+          "points": [
+            "15",
+            "0"
+          ],
+          "received_at": "2026-12-24T04:33:10.139973Z",
+          "sequence": 34,
+          "server": 1,
+          "sets": [
+            0,
+            0
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-24T04:33:10.313305Z"
+        },
+        "status": "live",
+        "surface": "hard",
+        "tier": "itf_m15",
+        "tier_source": "name",
+        "tour": "itf",
+        "tournament": "M15 Bali 5",
+        "tournament_id": "15619",
+        "updated_at": "2026-12-24T04:28:15.392184Z"
+      },
+      {
+        "court": null,
+        "created_at": "2026-12-24T04:28:12.279176Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "women",
+        "has_analysis": false,
+        "has_market": false,
+        "id": 234824,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2026-12-24T04:28:12.278214Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "2008-12-15",
+            "country": "jpn",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 2711,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Ayaho Okude Okude",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-23T17:52:11.605046Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "wta"
+          },
+          "p2": {
+            "archive_player_id": 269679,
+            "backhand": null,
+            "birthday": "2009-11-16",
+            "country": "chn",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 11827,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Xiang Liu",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-23T17:52:11.605046Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "wta"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Quarterfinals",
+        "round_code": "QF",
+        "round_label": null,
+        "scheduled_time": "2026-12-24T04:00:00Z",
+        "score": {
+          "accepted_at": "2026-12-24T04:32:17.971418Z",
+          "age_seconds": 66,
+          "changing_sources_count": 2,
+          "corroborated": true,
+          "corroborated_age_seconds": 27,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              1
+            ],
+            [
+              1
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 1,
+          "origin": "observed",
+          "points": [
+            "0",
+            "0"
+          ],
+          "received_at": "2026-12-24T04:32:17.899715Z",
+          "sequence": 3,
+          "server": 2,
+          "sets": [
+            0,
+            0
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-24T04:33:22.955540Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Hyogo Women 02, 13-16 Playoff",
+        "tournament_id": null,
+        "updated_at": "2026-12-24T04:28:12.281970Z"
+      },
+      {
+        "court": "Court E",
+        "created_at": "2026-12-23T10:31:46.497192Z",
+        "draw": "doubles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": false,
+        "id": 234767,
+        "indoor": false,
+        "is_doubles": true,
+        "is_qualifying": false,
+        "live_at": "2026-12-24T03:28:29.007214Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": null,
+            "data_completeness": {
+              "known": null,
+              "missing": [],
+              "note": "doubles team — per-player profile fields do not apply",
+              "of": null
+            },
+            "hand": null,
+            "id": 30832,
+            "is_doubles_team": true,
+            "itf_ranking": null,
+            "name": "Daniil Sarksian / Lai",
+            "ranking": null,
+            "ranking_checked_at": null,
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": null,
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": null,
+            "data_completeness": {
+              "known": null,
+              "missing": [],
+              "note": "doubles team — per-player profile fields do not apply",
+              "of": null
+            },
+            "hand": null,
+            "id": 49766,
+            "is_doubles_team": true,
+            "itf_ranking": null,
+            "name": "Anthony Susanto / Shaheed Alam",
+            "ranking": null,
+            "ranking_checked_at": null,
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": null,
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "M15 Bali 5 - Quarter-finals",
+        "round_code": "QF",
+        "round_label": null,
+        "scheduled_time": "2026-12-24T04:00:00Z",
+        "score": {
+          "accepted_at": "2026-12-24T04:33:22.325803Z",
+          "age_seconds": 2,
+          "changing_sources_count": 1,
+          "corroborated": true,
+          "corroborated_age_seconds": 1,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "inferred",
+            "rule": "match_tiebreak"
+          },
+          "games": [
+            [
+              7,
+              1
+            ],
+            [
+              5,
+              5
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 1,
+          "origin": "observed",
+          "points": [
+            "15",
+            "15"
+          ],
+          "received_at": "2026-12-24T04:33:22.212018Z",
+          "sequence": 106,
+          "server": 2,
+          "sets": [
+            1,
+            0
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-24T04:33:22.325797Z"
+        },
+        "status": "live",
+        "surface": "hard",
+        "tier": "itf_m15",
+        "tier_source": "name",
+        "tour": "itf",
+        "tournament": "M15 Bali 5",
+        "tournament_id": "15621",
+        "updated_at": "2026-12-24T04:28:17.525047Z"
+      },
+      {
+        "court": "Court F",
+        "created_at": "2026-12-23T10:31:46.031882Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 234765,
+        "indoor": false,
+        "is_doubles": false,
+        "is_qualifying": false,
+        "live_at": "2026-12-24T03:19:23.321656Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 213806,
+            "backhand": null,
+            "birthday": "2007-04-23",
+            "country": "ind",
+            "data_completeness": {
+              "known": 3,
+              "missing": [
+                "backhand",
+                "hand"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 1289,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Kriish Tyagi",
+            "ranking": 950,
+            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_movement": "up",
+            "ranking_points": 24,
+            "ranking_status": "ranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": 1,
+            "birthday": "1999-01-23",
+            "country": "ina",
+            "data_completeness": {
+              "known": 5,
+              "missing": [],
+              "of": 5
+            },
+            "hand": "R",
+            "id": 1945,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Muhamad Rifqi Fitriadi",
+            "ranking": 519,
+            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_movement": "down",
+            "ranking_points": 87,
+            "ranking_status": "ranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "M15 Bali 5 - 1/8-finals",
+        "round_code": "R16",
+        "round_label": null,
+        "scheduled_time": "2026-12-24T04:00:00Z",
+        "score": {
+          "accepted_at": "2026-12-24T04:32:52.362098Z",
+          "age_seconds": 32,
+          "changing_sources_count": 2,
+          "corroborated": true,
+          "corroborated_age_seconds": 7,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "inferred",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              3,
+              2
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 7,
+          "origin": "observed",
+          "points": [
+            "0",
+            "0"
+          ],
+          "received_at": "2026-12-24T04:32:52.229428Z",
+          "sequence": 92,
+          "server": 1,
+          "sets": [
+            0,
+            1
+          ],
+          "sources_count": 3,
+          "stale": false,
+          "timestamp": "2026-12-24T04:32:52.362096Z"
+        },
+        "status": "live",
+        "surface": "hard",
+        "tier": "itf_m15",
+        "tier_source": "name",
+        "tour": "itf",
+        "tournament": "M15 Bali 5",
+        "tournament_id": "15619",
+        "updated_at": "2026-12-24T04:28:15.483295Z"
+      },
+      {
+        "court": "Court C",
+        "created_at": "2026-12-23T10:42:15.295049Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 234770,
+        "indoor": false,
+        "is_doubles": false,
+        "is_qualifying": false,
+        "live_at": "2026-12-24T03:41:43.900879Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 106290,
+            "backhand": 2,
+            "birthday": "1994-01-30",
+            "country": "pol",
+            "data_completeness": {
+              "known": 5,
+              "missing": [],
+              "of": 5
+            },
+            "hand": "R",
+            "id": 677,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Filip Peliwo",
+            "ranking": 574,
+            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_movement": "up",
+            "ranking_points": 73,
+            "ranking_status": "ranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "1997-01-14",
+            "country": "ind",
+            "data_completeness": {
+              "known": 3,
+              "missing": [
+                "backhand",
+                "hand"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 957,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Sasikumar Mukund",
+            "ranking": 705,
+            "ranking_checked_at": "2026-12-24T04:23:18.857298Z",
+            "ranking_movement": "down",
+            "ranking_points": 48,
+            "ranking_status": "ranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "M15 Bali 5 - 1/8-finals",
+        "round_code": "R16",
+        "round_label": null,
+        "scheduled_time": "2026-12-24T04:00:00Z",
+        "score": {
+          "accepted_at": "2026-12-24T04:33:01.334469Z",
+          "age_seconds": 23,
+          "changing_sources_count": 2,
+          "corroborated": true,
+          "corroborated_age_seconds": 5,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "inferred",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              2,
+              0
+            ],
+            [
+              6,
+              2
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 5,
+          "origin": "observed",
+          "points": [
+            "15",
+            "15"
+          ],
+          "received_at": "2026-12-24T04:33:01.299213Z",
+          "sequence": 60,
+          "server": 2,
+          "sets": [
+            0,
+            1
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-24T04:33:01.334466Z"
+        },
+        "status": "live",
+        "surface": "hard",
+        "tier": "itf_m15",
+        "tier_source": "name",
+        "tour": "itf",
+        "tournament": "M15 Bali 5",
+        "tournament_id": "15619",
+        "updated_at": "2026-12-24T04:28:15.438385Z"
+      }
+    ],
+    "meta": {
+      "count": 9,
+      "has_more": false,
+      "limit": 200,
+      "offset": 0,
+      "total": 9
+    }
+  }
+}
