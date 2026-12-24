@@ -12,6 +12,7 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -27,12 +28,14 @@ jobs:
       - name: Fetch live matches
         env:
           LIVETENNISAPI_KEY: ${{ secrets.LIVETENNISAPI_KEY }}
-        run: python fetch_tennis.py --status live
+          RUN_STATUS: live
+        run: python fetch_tennis.py
 
       - name: Fetch upcoming matches
         env:
           LIVETENNISAPI_KEY: ${{ secrets.LIVETENNISAPI_KEY }}
-        run: python fetch_tennis.py --status upcoming
+          RUN_STATUS: upcoming
+        run: python fetch_tennis.py
 
       - name: Save updated data
         run: |
