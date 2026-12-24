@@ -1,37 +1,46 @@
-import os
-import json
-from datetime import datetime, timezone
-from pathlib import Path
-import requests
 
-BASE = "https://api.livetennisapi.com/api/public/v1"
-KEY = os.environ["LIVETENNISAPI_KEY"]
-HEADERS = {"X-API-Key": KEY}
-OUT = Path("data")
-OUT.mkdir(exist_ok=True)
+name: Refresh tennis data
 
-def get_json(path, params=None):
-    response = requests.get(f"{BASE}{path}", headers=HEADERS, params=params, timeout=25)
-    if response.status_code == 403:
-        raise RuntimeError("API returned 403. Check your free-plan access and daily quota.")
-    response.raise_for_status()
-    return response.json()
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 * * * *"
 
-def main():
-    # One request per run; choose live or upcoming via RUN_STATUS.
-    status = os.getenv("RUN_STATUS", "live")
-    if status not in ("live", "upcoming"):
-        raise ValueError("RUN_STATUS must be live or upcoming")
-    payload = get_json("/matches", {"status": status, "limit": 200})
-    stamped = {
-        "retrieved_at_utc": datetime.now(timezone.utc).isoformat(),
-        "source": "Live Tennis API",
-        "status_requested": status,
-        "data": payload
-    }
-    target = OUT / f"{status}.json"
-    target.write_text(json.dumps(stamped, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Saved {target}; retrieved at {stamped['retrieved_at_utc']}")
+permissions:
+  contents: write
 
-if __name__ == "__main__":
-    main()
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch live matches
+        env:
+          LIVETENNISAPI_KEY: ${{ secrets.LIVETENNISAPI_KEY }}
+          RUN_STATUS: live
+        run: python fetch_tennis.py
+
+      - name: Fetch upcoming matches
+        env:
+          LIVETENNISAPI_KEY: ${{ secrets.LIVETENNISAPI_KEY }}
+          RUN_STATUS: upcoming
+        run: python fetch_tennis.py
+
+      - name: Save updated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          git diff --cached --quiet || git commit -m "Refresh tennis data"
+          git push
