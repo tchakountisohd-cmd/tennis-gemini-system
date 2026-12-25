@@ -1,132 +1,15 @@
 {
-  "retrieved_at_utc": "2026-12-25T13:46:54.668403+00:00",
+  "retrieved_at_utc": "2026-12-25T19:50:51.196421+00:00",
   "source": "Live Tennis API",
   "status_requested": "live",
   "data": {
-    "data": [
-      {
-        "court": "Court 1",
-        "created_at": "2026-12-24T17:07:46.284825Z",
-        "draw": "doubles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "women",
-        "has_analysis": false,
-        "has_market": false,
-        "id": 234863,
-        "indoor": false,
-        "is_doubles": true,
-        "is_qualifying": false,
-        "live_at": "2026-12-25T13:24:29.436788Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": null,
-            "country": null,
-            "data_completeness": {
-              "known": null,
-              "missing": [],
-              "note": "doubles team — per-player profile fields do not apply",
-              "of": null
-            },
-            "hand": null,
-            "id": 48314,
-            "is_doubles_team": true,
-            "itf_ranking": null,
-            "name": "Ilay Yoruk / Laura Boehner",
-            "ranking": null,
-            "ranking_checked_at": null,
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": null,
-            "tour": "wta"
-          },
-          "p2": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": null,
-            "country": null,
-            "data_completeness": {
-              "known": null,
-              "missing": [],
-              "note": "doubles team — per-player profile fields do not apply",
-              "of": null
-            },
-            "hand": null,
-            "id": 49734,
-            "is_doubles_team": true,
-            "itf_ranking": null,
-            "name": "Doga Turkmen / Duru Soke",
-            "ranking": null,
-            "ranking_checked_at": null,
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": null,
-            "tour": "wta"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": "W15 Antalya 13 - Semi-finals",
-        "round_code": "SF",
-        "round_label": null,
-        "scheduled_time": "2026-12-25T12:00:00Z",
-        "score": {
-          "accepted_at": "2026-12-25T13:46:49.133538Z",
-          "age_seconds": 5,
-          "changing_sources_count": 1,
-          "corroborated": false,
-          "corroborated_age_seconds": null,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "inferred",
-            "rule": "match_tiebreak"
-          },
-          "games": [
-            [
-              1
-            ],
-            [
-              4
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 5,
-          "origin": "observed",
-          "points": [
-            "15",
-            "15"
-          ],
-          "received_at": "2026-12-25T13:46:49.013167Z",
-          "sequence": 27,
-          "server": 1,
-          "sets": [
-            0,
-            0
-          ],
-          "sources_count": 2,
-          "stale": false,
-          "timestamp": "2026-12-25T13:46:49.133532Z"
-        },
-        "status": "live",
-        "surface": "clay",
-        "tier": "itf_w15",
-        "tier_source": "name",
-        "tour": "itf",
-        "tournament": "W15 Antalya 13",
-        "tournament_id": "5504",
-        "updated_at": "2026-12-25T13:38:04.720955Z"
-      }
-    ],
+    "data": [],
     "meta": {
-      "count": 1,
+      "count": 0,
       "has_more": false,
       "limit": 200,
       "offset": 0,
-      "total": 1
+      "total": 0
     }
   }
 }
