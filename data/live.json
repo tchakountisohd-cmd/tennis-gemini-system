@@ -1,15 +1,610 @@
 {
-  "retrieved_at_utc": "2026-12-25T23:59:35.906548+00:00",
+  "retrieved_at_utc": "2026-12-26T05:53:40.369667+00:00",
   "source": "Live Tennis API",
   "status_requested": "live",
   "data": {
-    "data": [],
+    "data": [
+      {
+        "court": null,
+        "created_at": "2026-12-26T02:00:04.869872Z",
+        "draw": "singles",
+        "event_status": "Interrupted",
+        "event_status_updated_at": "2026-12-26T04:09:03.585331Z",
+        "format": "BO3",
+        "gender": "women",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 235034,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2026-12-26T02:00:04.868722Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 201612,
+            "backhand": null,
+            "birthday": "1982-07-05",
+            "country": "jpn",
+            "data_completeness": {
+              "known": 4,
+              "missing": [
+                "backhand"
+              ],
+              "of": 5
+            },
+            "hand": "R",
+            "id": 2625,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Junri Namigata",
+            "ranking": 1159,
+            "ranking_checked_at": "2026-12-26T05:24:16.517383Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "wta"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "2005-07-14",
+            "country": "JPN",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 37534,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Rena Tanaka",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-26T05:24:16.702947Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unverified",
+            "tour": "wta"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Semifinals",
+        "round_code": "SF",
+        "round_label": null,
+        "scheduled_time": "2026-12-26T01:45:00Z",
+        "score": {
+          "accepted_at": "2026-12-26T02:54:11.495520Z",
+          "age_seconds": 10768,
+          "changing_sources_count": 0,
+          "corroborated": true,
+          "corroborated_age_seconds": 10009,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              0,
+              2
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 1324,
+          "origin": "observed",
+          "points": [
+            "15",
+            "15"
+          ],
+          "received_at": "2026-12-26T02:54:11.185573Z",
+          "sequence": 78,
+          "server": 1,
+          "sets": [
+            0,
+            1
+          ],
+          "sources_count": 0,
+          "stale": true,
+          "timestamp": "2026-12-26T05:31:36.158312Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Hyogo Women 02, 1-4 Playoff",
+        "tournament_id": null,
+        "updated_at": "2026-12-26T04:09:03.592729Z"
+      },
+      {
+        "court": null,
+        "created_at": "2026-12-26T02:30:47.410624Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 235036,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2026-12-26T02:30:47.409714Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 209043,
+            "backhand": null,
+            "birthday": "1999-09-27",
+            "country": "jpn",
+            "data_completeness": {
+              "known": 4,
+              "missing": [
+                "backhand"
+              ],
+              "of": 5
+            },
+            "hand": "R",
+            "id": 461,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Yuta Kikuchi",
+            "ranking": 969,
+            "ranking_checked_at": "2026-12-26T05:24:16.517383Z",
+            "ranking_movement": "up",
+            "ranking_points": 23,
+            "ranking_status": "ranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": 200665,
+            "backhand": 2,
+            "birthday": "1998-01-26",
+            "country": "jpn",
+            "data_completeness": {
+              "known": 5,
+              "missing": [],
+              "of": 5
+            },
+            "hand": "R",
+            "id": 1247,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Yuta Kawahashi",
+            "ranking": 1164,
+            "ranking_checked_at": "2026-12-26T05:24:16.517383Z",
+            "ranking_movement": "up",
+            "ranking_points": 13,
+            "ranking_status": "ranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Semifinals",
+        "round_code": "SF",
+        "round_label": null,
+        "scheduled_time": "2026-12-26T02:15:00Z",
+        "score": {
+          "accepted_at": "2026-12-26T02:52:59.121944Z",
+          "age_seconds": 10841,
+          "changing_sources_count": 0,
+          "corroborated": true,
+          "corroborated_age_seconds": 10017,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              3
+            ],
+            [
+              3
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 1375,
+          "origin": "observed",
+          "points": [
+            "15",
+            "30"
+          ],
+          "received_at": "2026-12-26T02:52:58.840287Z",
+          "sequence": 31,
+          "server": 2,
+          "sets": [
+            0,
+            0
+          ],
+          "sources_count": 0,
+          "stale": true,
+          "timestamp": "2026-12-26T05:30:44.819804Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Hyogo Men 03, 1-4 Playoff",
+        "tournament_id": null,
+        "updated_at": "2026-12-26T02:51:31.794683Z"
+      },
+      {
+        "court": "Court 1",
+        "created_at": "2026-12-25T09:30:18.818340Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "women",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 234980,
+        "indoor": false,
+        "is_doubles": false,
+        "is_qualifying": false,
+        "live_at": "2026-12-26T04:39:48.511397Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 230870,
+            "backhand": 2,
+            "birthday": "2005-02-14",
+            "country": "ger",
+            "data_completeness": {
+              "known": 5,
+              "missing": [],
+              "of": 5
+            },
+            "hand": "R",
+            "id": 284,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Ella Seidel",
+            "ranking": 231,
+            "ranking_checked_at": "2026-12-26T05:24:16.517383Z",
+            "ranking_movement": "same",
+            "ranking_points": 330,
+            "ranking_status": "ranked",
+            "tour": "wta"
+          },
+          "p2": {
+            "archive_player_id": 269870,
+            "backhand": null,
+            "birthday": "2007-03-01",
+            "country": "rus",
+            "data_completeness": {
+              "known": 4,
+              "missing": [
+                "backhand"
+              ],
+              "of": 5
+            },
+            "hand": "L",
+            "id": 2431,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Victoria Milovanova",
+            "ranking": 421,
+            "ranking_checked_at": "2026-12-26T05:24:16.517383Z",
+            "ranking_movement": "down",
+            "ranking_points": 145,
+            "ranking_status": "ranked",
+            "tour": "wta"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "W35 Pune - Semi-finals",
+        "round_code": "SF",
+        "round_label": null,
+        "scheduled_time": "2026-12-26T04:40:00Z",
+        "score": {
+          "accepted_at": "2026-12-26T05:53:16.570293Z",
+          "age_seconds": 23,
+          "changing_sources_count": 1,
+          "corroborated": true,
+          "corroborated_age_seconds": 6,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "inferred",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              6
+            ],
+            [
+              6
+            ]
+          ],
+          "is_tiebreak": true,
+          "observed_age_seconds": 6,
+          "origin": "observed",
+          "points": [
+            "6",
+            "5"
+          ],
+          "received_at": "2026-12-26T05:53:16.273745Z",
+          "sequence": 94,
+          "server": 2,
+          "sets": [
+            0,
+            0
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-26T05:53:16.570256Z"
+        },
+        "status": "live",
+        "surface": "hard",
+        "tier": "itf_w35",
+        "tier_source": "name",
+        "tour": "itf",
+        "tournament": "W35 Pune",
+        "tournament_id": "15620",
+        "updated_at": "2026-12-26T05:47:31.904884Z"
+      },
+      {
+        "court": "Court 2",
+        "created_at": "2026-12-25T11:13:32.174780Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "women",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 234994,
+        "indoor": false,
+        "is_doubles": false,
+        "is_qualifying": false,
+        "live_at": "2026-12-26T04:37:57.730039Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 246481,
+            "backhand": null,
+            "birthday": "2000-10-29",
+            "country": "ind",
+            "data_completeness": {
+              "known": 3,
+              "missing": [
+                "backhand",
+                "hand"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 691,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Sahaja Yamalapalli",
+            "ranking": 425,
+            "ranking_checked_at": "2026-12-26T05:24:16.517383Z",
+            "ranking_movement": "up",
+            "ranking_points": 142,
+            "ranking_status": "ranked",
+            "tour": "wta"
+          },
+          "p2": {
+            "archive_player_id": 220645,
+            "backhand": null,
+            "birthday": "2000-08-06",
+            "country": "ger",
+            "data_completeness": {
+              "known": 3,
+              "missing": [
+                "backhand",
+                "hand"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 5002,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Franziska Sziedat",
+            "ranking": 498,
+            "ranking_checked_at": "2026-12-26T05:24:16.517383Z",
+            "ranking_movement": "up",
+            "ranking_points": 110,
+            "ranking_status": "ranked",
+            "tour": "wta"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "W35 Pune - Semi-finals",
+        "round_code": "SF",
+        "round_label": null,
+        "scheduled_time": "2026-12-26T04:40:00Z",
+        "score": {
+          "accepted_at": "2026-12-26T05:53:34.591741Z",
+          "age_seconds": 5,
+          "changing_sources_count": 1,
+          "corroborated": true,
+          "corroborated_age_seconds": 5,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "inferred",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              6,
+              3
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 5,
+          "origin": "observed",
+          "points": [
+            "15",
+            "30"
+          ],
+          "received_at": "2026-12-26T05:53:34.480339Z",
+          "sequence": 88,
+          "server": 1,
+          "sets": [
+            1,
+            0
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-26T05:53:34.591737Z"
+        },
+        "status": "live",
+        "surface": "hard",
+        "tier": "itf_w35",
+        "tier_source": "name",
+        "tour": "itf",
+        "tournament": "W35 Pune",
+        "tournament_id": "15620",
+        "updated_at": "2026-12-26T05:47:31.955073Z"
+      },
+      {
+        "court": null,
+        "created_at": "2026-12-25T09:30:20.719987Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "women",
+        "has_analysis": false,
+        "has_market": false,
+        "id": 234983,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": false,
+        "live_at": "2026-12-26T05:19:06.295711Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 214981,
+            "backhand": null,
+            "birthday": "1999-06-17",
+            "country": "kaz",
+            "data_completeness": {
+              "known": 4,
+              "missing": [
+                "backhand"
+              ],
+              "of": 5
+            },
+            "hand": "R",
+            "id": 47,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Elena Rybakina",
+            "ranking": 1,
+            "ranking_checked_at": "2026-12-26T05:24:16.517383Z",
+            "ranking_movement": "same",
+            "ranking_points": 8099,
+            "ranking_status": "ranked",
+            "tour": "wta"
+          },
+          "p2": {
+            "archive_player_id": 214544,
+            "backhand": null,
+            "birthday": "1998-05-05",
+            "country": "blr",
+            "data_completeness": {
+              "known": 4,
+              "missing": [
+                "backhand"
+              ],
+              "of": 5
+            },
+            "hand": "R",
+            "id": 55,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Aryna Sabalenka",
+            "ranking": 3,
+            "ranking_checked_at": "2026-12-26T05:24:16.517383Z",
+            "ranking_movement": "same",
+            "ranking_points": 6685,
+            "ranking_status": "ranked",
+            "tour": "wta"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "The Six - Semi-finals",
+        "round_code": "SF",
+        "round_label": null,
+        "scheduled_time": "2026-12-26T05:20:00Z",
+        "score": {
+          "accepted_at": "2026-12-26T05:53:34.014816Z",
+          "age_seconds": 6,
+          "changing_sources_count": 1,
+          "corroborated": false,
+          "corroborated_age_seconds": null,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              4
+            ],
+            [
+              5
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 6,
+          "origin": "observed",
+          "points": [
+            "AD",
+            "40"
+          ],
+          "received_at": "2026-12-26T05:53:33.770719Z",
+          "sequence": 61,
+          "server": 1,
+          "sets": [
+            0,
+            0
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-26T05:53:34.014810Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "exhibition",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "The Six",
+        "tournament_id": "15623",
+        "updated_at": "2026-12-26T05:47:33.380480Z"
+      }
+    ],
     "meta": {
-      "count": 0,
+      "count": 5,
       "has_more": false,
       "limit": 200,
       "offset": 0,
-      "total": 0
+      "total": 5
     }
   }
 }
