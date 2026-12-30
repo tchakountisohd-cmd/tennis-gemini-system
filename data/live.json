@@ -1,403 +1,12 @@
 {
-  "retrieved_at_utc": "2026-12-30T16:06:24.932036+00:00",
+  "retrieved_at_utc": "2026-12-30T22:06:00.007719+00:00",
   "source": "Live Tennis API",
   "status_requested": "live",
   "data": {
     "data": [
       {
-        "court": "Court 2",
-        "created_at": "2026-12-29T16:23:31.911754Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "men",
-        "has_analysis": true,
-        "has_market": true,
-        "id": 235543,
-        "indoor": false,
-        "is_doubles": false,
-        "is_qualifying": false,
-        "live_at": "2026-12-30T13:13:26.216548Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 214077,
-            "backhand": null,
-            "birthday": "2005-06-16",
-            "country": "slo",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 2356,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 12,
-              "rank": 435,
-              "rank_date": "2026-12-28",
-              "system": "itf_mt"
-            },
-            "name": "Vaal Urankar",
-            "ranking": 2299,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": "up",
-            "ranking_points": 1,
-            "ranking_status": "ranked",
-            "tour": "atp"
-          },
-          "p2": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": "2005-04-21",
-            "country": "fra",
-            "data_completeness": {
-              "known": 2,
-              "missing": [
-                "backhand",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 49703,
-            "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Sam Olszakowski",
-            "ranking": null,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "atp"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": "M15 Monastir 46 - 1/16-finals",
-        "round_code": "R32",
-        "round_label": null,
-        "scheduled_time": "2026-12-30T11:00:00Z",
-        "score": {
-          "accepted_at": "2026-12-30T16:01:46.223978Z",
-          "age_seconds": 276,
-          "changing_sources_count": 1,
-          "corroborated": true,
-          "corroborated_age_seconds": 64,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "inferred",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              7,
-              5,
-              3
-            ],
-            [
-              6,
-              7,
-              4
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 23,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2026-12-30T16:01:46.129915Z",
-          "sequence": 54,
-          "server": 2,
-          "sets": [
-            1,
-            1
-          ],
-          "sources_count": 1,
-          "stale": true,
-          "timestamp": "2026-12-30T16:05:59.973528Z"
-        },
-        "status": "live",
-        "surface": "hard",
-        "tier": "itf_m15",
-        "tier_source": "name",
-        "tour": "itf",
-        "tournament": "M15 Monastir 46",
-        "tournament_id": "5071",
-        "updated_at": "2026-12-30T16:01:12.876760Z"
-      },
-      {
-        "court": "Court 2",
-        "created_at": "2026-12-29T00:00:20.303207Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "men",
-        "has_analysis": true,
-        "has_market": true,
-        "id": 235459,
-        "indoor": false,
-        "is_doubles": false,
-        "is_qualifying": false,
-        "live_at": "2026-12-30T13:34:04.587593Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 209120,
-            "backhand": 2,
-            "birthday": "2003-05-05",
-            "country": "mar",
-            "data_completeness": {
-              "known": 5,
-              "missing": [],
-              "of": 5
-            },
-            "hand": "R",
-            "id": 5016,
-            "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Yassine Dlimi",
-            "ranking": 560,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": "down",
-            "ranking_points": 75,
-            "ranking_status": "ranked",
-            "tour": "atp"
-          },
-          "p2": {
-            "archive_player_id": 208206,
-            "backhand": null,
-            "birthday": "2003-10-14",
-            "country": "mar",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 10933,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 1,
-              "rank": 2312,
-              "rank_date": "2026-12-28",
-              "system": "itf_mt"
-            },
-            "name": "Walid Ahouda",
-            "ranking": 636,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": "down",
-            "ranking_points": 60,
-            "ranking_status": "ranked",
-            "tour": "atp"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": "M25 Marrakech 2 - 1/16-finals",
-        "round_code": "R32",
-        "round_label": null,
-        "scheduled_time": "2026-12-30T13:35:00Z",
-        "score": {
-          "accepted_at": "2026-12-30T16:05:59.543697Z",
-          "age_seconds": 23,
-          "changing_sources_count": 1,
-          "corroborated": true,
-          "corroborated_age_seconds": 15,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "inferred",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              4,
-              6,
-              3
-            ],
-            [
-              6,
-              4,
-              3
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 7,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2026-12-30T16:05:59.106674Z",
-          "sequence": 182,
-          "server": 1,
-          "sets": [
-            1,
-            1
-          ],
-          "sources_count": 3,
-          "stale": false,
-          "timestamp": "2026-12-30T16:06:16.009034Z"
-        },
-        "status": "live",
-        "surface": "clay",
-        "tier": "itf_m25",
-        "tier_source": "name",
-        "tour": "itf",
-        "tournament": "M25 Marrakech 2",
-        "tournament_id": "15631",
-        "updated_at": "2026-12-30T16:01:13.763397Z"
-      },
-      {
         "court": null,
-        "created_at": "2026-12-30T13:55:38.948372Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "men",
-        "has_analysis": true,
-        "has_market": true,
-        "id": 235660,
-        "indoor": null,
-        "is_doubles": false,
-        "is_qualifying": null,
-        "live_at": "2026-12-30T13:55:38.947235Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 212274,
-            "backhand": null,
-            "birthday": "2001-11-06",
-            "country": "ned",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 20511,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 2,
-              "rank": 1944,
-              "rank_date": "2026-05-25",
-              "system": "itf_mt"
-            },
-            "name": "Jurriaan Bol",
-            "ranking": 1287,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "atp"
-          },
-          "p2": {
-            "archive_player_id": 206886,
-            "backhand": null,
-            "birthday": "2000-03-12",
-            "country": "ned",
-            "data_completeness": {
-              "known": 2,
-              "missing": [
-                "backhand",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 31652,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 3,
-              "rank": 1663,
-              "rank_date": "2026-12-28",
-              "system": "itf_mt"
-            },
-            "name": "Amadatus Admiraal",
-            "ranking": null,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "atp"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": null,
-        "round_code": null,
-        "round_label": null,
-        "scheduled_time": "2026-12-30T13:45:00Z",
-        "score": {
-          "accepted_at": "2026-12-30T16:03:16.784550Z",
-          "age_seconds": 186,
-          "changing_sources_count": 1,
-          "corroborated": false,
-          "corroborated_age_seconds": null,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "default",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              6,
-              3,
-              1
-            ],
-            [
-              3,
-              6,
-              4
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 9,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2026-12-30T16:03:16.487061Z",
-          "sequence": 41,
-          "server": 2,
-          "sets": [
-            1,
-            1
-          ],
-          "sources_count": 1,
-          "stale": true,
-          "timestamp": "2026-12-30T16:06:13.205102Z"
-        },
-        "status": "live",
-        "surface": null,
-        "tier": "utr",
-        "tier_source": "name",
-        "tour": null,
-        "tournament": "UTR PTT Arnhem Men 01, Group D",
-        "tournament_id": null,
-        "updated_at": "2026-12-30T16:01:04.234995Z"
-      },
-      {
-        "court": "Court 3",
-        "created_at": "2026-12-30T10:34:20.771215Z",
+        "created_at": "2026-12-30T20:31:35.448463Z",
         "draw": "singles",
         "event_status": null,
         "event_status_updated_at": null,
@@ -405,314 +14,18 @@
         "gender": "men",
         "has_analysis": false,
         "has_market": false,
-        "id": 235644,
-        "indoor": false,
-        "is_doubles": false,
-        "is_qualifying": false,
-        "live_at": "2026-12-30T14:18:13.918013Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 213823,
-            "backhand": null,
-            "birthday": "2004-03-22",
-            "country": "ita",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 12234,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 4,
-              "rank": 1399,
-              "rank_date": "2026-12-28",
-              "system": "itf_mt"
-            },
-            "name": "Federico Guarducci",
-            "ranking": 1678,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "atp"
-          },
-          "p2": {
-            "archive_player_id": 214499,
-            "backhand": null,
-            "birthday": "2005-09-17",
-            "country": "esp",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 12258,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 9,
-              "rank": 676,
-              "rank_date": "2026-12-28",
-              "system": "itf_mt"
-            },
-            "name": "Javier Munoz Fuster",
-            "ranking": 1874,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": "up",
-            "ranking_points": 2,
-            "ranking_status": "ranked",
-            "tour": "atp"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": "Round of 32",
-        "round_code": "R32",
-        "round_label": null,
-        "scheduled_time": "2026-12-30T14:20:00Z",
-        "score": {
-          "accepted_at": "2026-12-30T16:05:46.364919Z",
-          "age_seconds": 36,
-          "changing_sources_count": 1,
-          "corroborated": false,
-          "corroborated_age_seconds": null,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "inferred",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              6,
-              0,
-              1
-            ],
-            [
-              2,
-              6,
-              0
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 2,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2026-12-30T16:05:46.022368Z",
-          "sequence": 95,
-          "server": 2,
-          "sets": [
-            1,
-            1
-          ],
-          "sources_count": 2,
-          "stale": false,
-          "timestamp": "2026-12-30T16:06:20.703782Z"
-        },
-        "status": "live",
-        "surface": "clay",
-        "tier": "itf_m25",
-        "tier_source": "name",
-        "tour": "itf",
-        "tournament": "M25 Marrakech 2",
-        "tournament_id": "15631",
-        "updated_at": "2026-12-30T16:01:13.890870Z"
-      },
-      {
-        "court": "Court 1",
-        "created_at": "2026-12-29T15:52:56.764203Z",
-        "draw": "singles",
-        "event_status": "Finished",
-        "event_status_updated_at": "2026-12-30T16:05:40.741917Z",
-        "format": "BO3",
-        "gender": "men",
-        "has_analysis": true,
-        "has_market": true,
-        "id": 235512,
-        "indoor": false,
-        "is_doubles": false,
-        "is_qualifying": false,
-        "live_at": "2026-12-30T14:29:04.163578Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": "2003-10-13",
-            "country": "mar",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 2204,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 18,
-              "rank": 159,
-              "rank_date": "2026-12-28",
-              "system": "itf_mt"
-            },
-            "name": "Hassani Youssef Kadiri",
-            "ranking": 1299,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": "up",
-            "ranking_points": 9,
-            "ranking_status": "ranked",
-            "tour": "atp"
-          },
-          "p2": {
-            "archive_player_id": 213005,
-            "backhand": null,
-            "birthday": "2008-08-29",
-            "country": "mar",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 10937,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 695.25,
-              "rank": 120,
-              "rank_date": "2026-12-28",
-              "system": "itf_jt"
-            },
-            "name": "Ali Missoum",
-            "ranking": 1851,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": "up",
-            "ranking_points": 2,
-            "ranking_status": "ranked",
-            "tour": "atp"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": "M25 Marrakech 2 - 1/16-finals",
-        "round_code": "R32",
-        "round_label": null,
-        "scheduled_time": "2026-12-30T14:30:00Z",
-        "score": {
-          "accepted_at": "2026-12-30T16:04:31.026986Z",
-          "age_seconds": 112,
-          "changing_sources_count": 1,
-          "corroborated": true,
-          "corroborated_age_seconds": 18,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "inferred",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              7,
-              5
-            ],
-            [
-              5,
-              1
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 18,
-          "origin": "observed",
-          "points": [
-            "AD",
-            "40"
-          ],
-          "received_at": "2026-12-30T16:04:30.700752Z",
-          "sequence": 136,
-          "server": 1,
-          "sets": [
-            1,
-            0
-          ],
-          "sources_count": 1,
-          "stale": false,
-          "timestamp": "2026-12-30T16:04:39.657987Z"
-        },
-        "status": "live",
-        "surface": "clay",
-        "tier": "itf_m25",
-        "tier_source": "name",
-        "tour": "itf",
-        "tournament": "M25 Marrakech 2",
-        "tournament_id": "15631",
-        "updated_at": "2026-12-30T16:05:40.746842Z"
-      },
-      {
-        "court": null,
-        "created_at": "2026-12-30T14:37:41.244179Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "women",
-        "has_analysis": true,
-        "has_market": true,
-        "id": 235661,
+        "id": 235718,
         "indoor": null,
         "is_doubles": false,
         "is_qualifying": null,
-        "live_at": "2026-12-30T14:37:41.243235Z",
+        "live_at": "2026-12-30T20:31:35.447249Z",
         "outcome": null,
         "players": {
           "p1": {
             "archive_player_id": null,
             "backhand": null,
-            "birthday": "1992-08-03",
-            "country": "lat",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 2572,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 2,
-              "rank": 1659,
-              "rank_date": "2026-12-28",
-              "system": "itf_wt"
-            },
-            "name": "Diana Marcinkevica",
-            "ranking": 1094,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": "up",
-            "ranking_points": 16,
-            "ranking_status": "ranked",
-            "tour": "wta"
-          },
-          "p2": {
-            "archive_player_id": 230122,
-            "backhand": null,
-            "birthday": "2003-12-02",
-            "country": "cze",
+            "birthday": "2008-01-01",
+            "country": "usa",
             "data_completeness": {
               "known": 2,
               "missing": [
@@ -723,17 +36,411 @@
               "of": 5
             },
             "hand": null,
-            "id": 38709,
+            "id": 12287,
             "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 1,
-              "rank": 2019,
-              "rank_date": "2026-05-25",
-              "system": "itf_wt"
-            },
-            "name": "Nelly Knezkova",
+            "itf_ranking": null,
+            "name": "Sean Grosman",
             "ranking": null,
-            "ranking_checked_at": "2026-12-30T15:46:16.621846Z",
+            "ranking_checked_at": "2026-12-30T21:47:30.192748Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "usa",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 43734,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Shaurya Bharadwaj",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-30T21:47:30.543231Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": null,
+        "round_code": null,
+        "round_label": null,
+        "scheduled_time": "2026-12-30T20:15:00Z",
+        "score": {
+          "accepted_at": "2026-12-30T22:04:22.409625Z",
+          "age_seconds": 97,
+          "changing_sources_count": 1,
+          "corroborated": true,
+          "corroborated_age_seconds": 5,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              3,
+              3
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 5,
+          "origin": "observed",
+          "points": [
+            "0",
+            "0"
+          ],
+          "received_at": "2026-12-30T22:04:22.327222Z",
+          "sequence": 109,
+          "server": 2,
+          "sets": [
+            0,
+            1
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-30T22:05:54.422883Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Philadelphia Men 01 Event 1, Group B",
+        "tournament_id": null,
+        "updated_at": "2026-12-30T22:04:46.105636Z"
+      },
+      {
+        "court": null,
+        "created_at": "2026-12-30T20:42:08.517947Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": true,
+        "has_market": true,
+        "id": 235719,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2026-12-30T20:42:08.516946Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "usa",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 50035,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Callum Markowitz",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-30T21:47:30.543231Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "usa",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 50036,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Tristan Stratton",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-30T21:47:30.543231Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": null,
+        "round_code": null,
+        "round_label": null,
+        "scheduled_time": "2026-12-30T20:25:00Z",
+        "score": {
+          "accepted_at": "2026-12-30T22:02:50.083927Z",
+          "age_seconds": 189,
+          "changing_sources_count": 1,
+          "corroborated": false,
+          "corroborated_age_seconds": null,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              7,
+              5
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 5,
+          "origin": "observed",
+          "points": [
+            "15",
+            "15"
+          ],
+          "received_at": "2026-12-30T22:02:50.041762Z",
+          "sequence": 27,
+          "server": 2,
+          "sets": [
+            1,
+            0
+          ],
+          "sources_count": 1,
+          "stale": true,
+          "timestamp": "2026-12-30T22:05:54.278902Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Philadelphia Men 01 Event 1, Group C",
+        "tournament_id": null,
+        "updated_at": "2026-12-30T22:04:46.133005Z"
+      },
+      {
+        "court": null,
+        "created_at": "2026-12-30T21:13:00.932575Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 235721,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2026-12-30T21:13:00.931554Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "2005-01-01",
+            "country": "usa",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 48741,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Mikkel Zinder",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-30T21:47:30.543231Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "2005-08-13",
+            "country": "ukr",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 50037,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Vitaliy Horovoy",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-30T21:47:30.543231Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": null,
+        "round_code": null,
+        "round_label": null,
+        "scheduled_time": "2026-12-30T21:00:00Z",
+        "score": {
+          "accepted_at": "2026-12-30T22:05:54.489183Z",
+          "age_seconds": 5,
+          "changing_sources_count": 1,
+          "corroborated": true,
+          "corroborated_age_seconds": 1,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              5
+            ],
+            [
+              5
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 1,
+          "origin": "observed",
+          "points": [
+            "30",
+            "15"
+          ],
+          "received_at": "2026-12-30T22:05:54.367863Z",
+          "sequence": 65,
+          "server": 1,
+          "sets": [
+            0,
+            0
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-30T22:05:54.489178Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Philadelphia Men 01 Event 1, Group C",
+        "tournament_id": null,
+        "updated_at": "2026-12-30T22:04:46.139857Z"
+      },
+      {
+        "court": null,
+        "created_at": "2026-12-30T21:13:01.020777Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "women",
+        "has_analysis": false,
+        "has_market": false,
+        "id": 235722,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2026-12-30T21:13:01.019689Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 266409,
+            "backhand": null,
+            "birthday": "2008-01-31",
+            "country": "usa",
+            "data_completeness": {
+              "known": 3,
+              "missing": [
+                "backhand",
+                "hand"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 12186,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Rachael Smith",
+            "ranking": 1260,
+            "ranking_checked_at": "2026-12-30T21:47:30.192748Z",
+            "ranking_movement": "down",
+            "ranking_points": 9,
+            "ranking_status": "ranked",
+            "tour": "wta"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "usa",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 43217,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Daria Budko",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-30T21:47:30.543231Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -745,13 +452,13 @@
         "round": null,
         "round_code": null,
         "round_label": null,
-        "scheduled_time": "2026-12-30T14:30:00Z",
+        "scheduled_time": "2026-12-30T21:00:00Z",
         "score": {
-          "accepted_at": "2026-12-30T16:03:16.769081Z",
-          "age_seconds": 186,
+          "accepted_at": "2026-12-30T22:05:11.814132Z",
+          "age_seconds": 47,
           "changing_sources_count": 1,
-          "corroborated": false,
-          "corroborated_age_seconds": null,
+          "corroborated": true,
+          "corroborated_age_seconds": 5,
           "deciding_match_tiebreak_next": false,
           "deciding_set": {
             "basis": "default",
@@ -759,270 +466,7 @@
           },
           "games": [
             [
-              7,
-              5
-            ],
-            [
-              5,
-              1
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 9,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2026-12-30T16:03:16.487189Z",
-          "sequence": 30,
-          "server": 2,
-          "sets": [
-            1,
-            0
-          ],
-          "sources_count": 1,
-          "stale": true,
-          "timestamp": "2026-12-30T16:06:13.225105Z"
-        },
-        "status": "live",
-        "surface": null,
-        "tier": "utr",
-        "tier_source": "name",
-        "tour": null,
-        "tournament": "UTR PTT Arnhem Women 01, Group D",
-        "tournament_id": null,
-        "updated_at": "2026-12-30T16:01:04.251204Z"
-      },
-      {
-        "court": null,
-        "created_at": "2026-12-30T15:29:46.132231Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "women",
-        "has_analysis": false,
-        "has_market": true,
-        "id": 235663,
-        "indoor": null,
-        "is_doubles": false,
-        "is_qualifying": null,
-        "live_at": "2026-12-30T15:29:46.130756Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": "2008-11-03",
-            "country": "usa",
-            "data_completeness": {
-              "known": 2,
-              "missing": [
-                "backhand",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 46282,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 32.25,
-              "rank": 1885,
-              "rank_date": "2026-12-28",
-              "system": "itf_jt"
-            },
-            "name": "Emily Morgan",
-            "ranking": null,
-            "ranking_checked_at": "2026-12-30T15:46:16.621846Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          },
-          "p2": {
-            "archive_player_id": 221384,
-            "backhand": null,
-            "birthday": "2003-04-10",
-            "country": "isr",
-            "data_completeness": {
-              "known": 2,
-              "missing": [
-                "backhand",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 46340,
-            "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Shachf Lieberman",
-            "ranking": null,
-            "ranking_checked_at": "2026-12-30T15:46:16.621846Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": "Quarterfinals",
-        "round_code": "QF",
-        "round_label": null,
-        "scheduled_time": "2026-12-30T15:15:00Z",
-        "score": {
-          "accepted_at": "2026-12-30T16:06:18.271299Z",
-          "age_seconds": 4,
-          "changing_sources_count": 1,
-          "corroborated": false,
-          "corroborated_age_seconds": null,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "default",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              6,
-              0
-            ],
-            [
-              2,
-              1
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 4,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2026-12-30T16:06:17.758089Z",
-          "sequence": 48,
-          "server": 1,
-          "sets": [
-            1,
-            0
-          ],
-          "sources_count": 2,
-          "stale": false,
-          "timestamp": "2026-12-30T16:06:18.271296Z"
-        },
-        "status": "live",
-        "surface": null,
-        "tier": "utr",
-        "tier_source": "name",
-        "tour": null,
-        "tournament": "UTR PTT Boca Raton Women 01, 13-16 Playoffs",
-        "tournament_id": null,
-        "updated_at": "2026-12-30T16:01:04.295222Z"
-      },
-      {
-        "court": null,
-        "created_at": "2026-12-30T15:29:46.050209Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "women",
-        "has_analysis": false,
-        "has_market": true,
-        "id": 235662,
-        "indoor": null,
-        "is_doubles": false,
-        "is_qualifying": null,
-        "live_at": "2026-12-30T15:29:46.047236Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 258532,
-            "backhand": null,
-            "birthday": "2005-10-25",
-            "country": "usa",
-            "data_completeness": {
-              "known": 2,
-              "missing": [
-                "backhand",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 9188,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 7,
-              "rank": 574,
-              "rank_date": "2026-12-28",
-              "system": "itf_wt"
-            },
-            "name": "Monika Wojcik",
-            "ranking": null,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          },
-          "p2": {
-            "archive_player_id": 269998,
-            "backhand": null,
-            "birthday": "2006-06-09",
-            "country": "usa",
-            "data_completeness": {
-              "known": 2,
-              "missing": [
-                "backhand",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 30953,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 1,
-              "rank": 2019,
-              "rank_date": "2026-05-25",
-              "system": "itf_wt"
-            },
-            "name": "Lucia Donnelly",
-            "ranking": null,
-            "ranking_checked_at": "2026-12-30T15:46:16.621846Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": "Quarterfinals",
-        "round_code": "QF",
-        "round_label": null,
-        "scheduled_time": "2026-12-30T15:15:00Z",
-        "score": {
-          "accepted_at": "2026-12-30T16:06:17.601496Z",
-          "age_seconds": 5,
-          "changing_sources_count": 1,
-          "corroborated": false,
-          "corroborated_age_seconds": null,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "default",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              2,
+              4,
               0
             ],
             [
@@ -1034,51 +478,201 @@
           "observed_age_seconds": 5,
           "origin": "observed",
           "points": [
-            "15",
-            "30"
+            "30",
+            "40"
           ],
-          "received_at": "2026-12-30T16:06:17.238061Z",
-          "sequence": 47,
-          "server": 1,
+          "received_at": "2026-12-30T22:05:11.741683Z",
+          "sequence": 60,
+          "server": 2,
           "sets": [
             0,
             1
           ],
           "sources_count": 2,
           "stale": false,
-          "timestamp": "2026-12-30T16:06:17.601491Z"
+          "timestamp": "2026-12-30T22:05:53.055014Z"
         },
         "status": "live",
         "surface": null,
         "tier": "utr",
         "tier_source": "name",
         "tour": null,
-        "tournament": "UTR PTT Boca Raton Women 01, 13-16 Playoffs",
+        "tournament": "UTR PTT Waco Women 01, 9-12 Playoffs",
         "tournament_id": null,
-        "updated_at": "2026-12-30T16:01:04.282695Z"
+        "updated_at": "2026-12-30T22:04:48.360575Z"
       },
       {
         "court": null,
-        "created_at": "2026-12-30T15:29:46.229147Z",
+        "created_at": "2026-12-30T21:23:26.794147Z",
         "draw": "singles",
         "event_status": null,
         "event_status_updated_at": null,
         "format": "BO3",
-        "gender": "women",
+        "gender": "men",
         "has_analysis": false,
-        "has_market": true,
-        "id": 235664,
+        "has_market": false,
+        "id": 235723,
         "indoor": null,
         "is_doubles": false,
         "is_qualifying": null,
-        "live_at": "2026-12-30T15:29:46.227565Z",
+        "live_at": "2026-12-30T21:23:26.793211Z",
         "outcome": null,
         "players": {
           "p1": {
-            "archive_player_id": 262890,
+            "archive_player_id": null,
             "backhand": null,
-            "birthday": "2005-10-26",
-            "country": "uru",
+            "birthday": null,
+            "country": "usa",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 39018,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Micah Ward",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-30T21:47:30.543231Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "aus",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 49945,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Anirudh Nallaparaju",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-30T21:47:30.543231Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Quarterfinals",
+        "round_code": "QF",
+        "round_label": null,
+        "scheduled_time": "2026-12-30T21:10:00Z",
+        "score": {
+          "accepted_at": "2026-12-30T22:05:35.669442Z",
+          "age_seconds": 24,
+          "changing_sources_count": 1,
+          "corroborated": true,
+          "corroborated_age_seconds": 5,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              4
+            ],
+            [
+              4
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 5,
+          "origin": "observed",
+          "points": [
+            "30",
+            "0"
+          ],
+          "received_at": "2026-12-30T22:05:35.355235Z",
+          "sequence": 57,
+          "server": 1,
+          "sets": [
+            0,
+            0
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2026-12-30T22:05:52.125866Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Waco Men 01, 13-16 Playoffs",
+        "tournament_id": null,
+        "updated_at": "2026-12-30T22:04:48.338130Z"
+      },
+      {
+        "court": null,
+        "created_at": "2026-12-30T21:44:00.503884Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 235724,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2026-12-30T21:44:00.503097Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "2006-01-01",
+            "country": "usa",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 13074,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Prathinav Chunduru",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-30T21:47:30.192748Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unverified",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": 210021,
+            "backhand": null,
+            "birthday": "2005-10-28",
+            "country": "kaz",
             "data_completeness": {
               "known": 3,
               "missing": [
@@ -1088,59 +682,28 @@
               "of": 5
             },
             "hand": null,
-            "id": 23483,
+            "id": 23494,
             "is_doubles_team": false,
             "itf_ranking": null,
-            "name": "Taly Licht",
-            "ranking": 1380,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          },
-          "p2": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": "2010-12-24",
-            "country": "CAN",
-            "data_completeness": {
-              "known": 2,
-              "missing": [
-                "backhand",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 42901,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 117.5,
-              "rank": 793,
-              "rank_date": "2026-12-28",
-              "system": "itf_jt"
-            },
-            "name": "Noelle Dai",
-            "ranking": null,
-            "ranking_checked_at": "2026-12-30T15:46:16.621846Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
+            "name": "Yerassyl Yerdilda",
+            "ranking": 2035,
+            "ranking_checked_at": "2026-12-30T21:47:30.192748Z",
+            "ranking_movement": "up",
+            "ranking_points": 1,
+            "ranking_status": "ranked",
+            "tour": "atp"
           }
         },
         "result_restated_at": null,
         "result_version": 1,
-        "round": "Quarterfinals",
-        "round_code": "QF",
+        "round": "Semifinals",
+        "round_code": "SF",
         "round_label": null,
-        "scheduled_time": "2026-12-30T15:15:00Z",
+        "scheduled_time": "2026-12-30T21:30:00Z",
         "score": {
-          "accepted_at": "2026-12-30T16:04:51.482018Z",
-          "age_seconds": 91,
-          "changing_sources_count": 1,
+          "accepted_at": "2026-12-30T22:05:59.151058Z",
+          "age_seconds": 0,
+          "changing_sources_count": 2,
           "corroborated": false,
           "corroborated_age_seconds": null,
           "deciding_match_tiebreak_next": false,
@@ -1150,132 +713,126 @@
           },
           "games": [
             [
-              5
+              2
             ],
             [
-              4
+              2
             ]
           ],
           "is_tiebreak": false,
-          "observed_age_seconds": 9,
+          "observed_age_seconds": 0,
           "origin": "observed",
           "points": [
-            "0",
-            "0"
+            "40",
+            "AD"
           ],
-          "received_at": "2026-12-30T16:04:51.364810Z",
-          "sequence": 14,
-          "server": 2,
+          "received_at": "2026-12-30T22:05:59.080177Z",
+          "sequence": 31,
+          "server": 1,
           "sets": [
             0,
             0
           ],
-          "sources_count": 1,
+          "sources_count": 2,
           "stale": false,
-          "timestamp": "2026-12-30T16:06:13.237408Z"
+          "timestamp": "2026-12-30T22:05:59.151054Z"
         },
         "status": "live",
         "surface": null,
         "tier": "utr",
         "tier_source": "name",
         "tour": null,
-        "tournament": "UTR PTT Boca Raton Women 01, 13-16 Playoffs",
+        "tournament": "UTR PTT Waco Men 01, 9-12 Playoffs",
         "tournament_id": null,
-        "updated_at": "2026-12-30T16:01:04.307826Z"
+        "updated_at": "2026-12-30T22:04:48.349767Z"
       },
       {
-        "court": "Court 4",
-        "created_at": "2026-12-29T15:52:57.530206Z",
+        "court": null,
+        "created_at": "2026-12-30T22:04:48.321903Z",
         "draw": "singles",
         "event_status": null,
         "event_status_updated_at": null,
         "format": "BO3",
         "gender": "men",
         "has_analysis": false,
-        "has_market": true,
-        "id": 235518,
-        "indoor": false,
+        "has_market": false,
+        "id": 235725,
+        "indoor": null,
         "is_doubles": false,
-        "is_qualifying": false,
-        "live_at": "2026-12-30T16:02:06.231106Z",
+        "is_qualifying": null,
+        "live_at": "2026-12-30T22:04:48.321083Z",
         "outcome": null,
         "players": {
           "p1": {
-            "archive_player_id": 210615,
-            "backhand": null,
-            "birthday": "2003-06-25",
-            "country": "rus",
-            "data_completeness": {
-              "known": 4,
-              "missing": [
-                "backhand"
-              ],
-              "of": 5
-            },
-            "hand": "L",
-            "id": 3482,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 17,
-              "rank": 208,
-              "rank_date": "2026-12-28",
-              "system": "itf_mt"
-            },
-            "name": "Egor Khotchenkov",
-            "ranking": 2320,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
-            "ranking_movement": "up",
-            "ranking_points": 1,
-            "ranking_status": "ranked",
-            "tour": "atp"
-          },
-          "p2": {
             "archive_player_id": null,
             "backhand": null,
-            "birthday": "2010-01-25",
-            "country": "mar",
+            "birthday": null,
+            "country": "usa",
             "data_completeness": {
-              "known": 2,
+              "known": 1,
               "missing": [
                 "backhand",
+                "birthday",
                 "hand",
                 "ranking"
               ],
               "of": 5
             },
             "hand": null,
-            "id": 34709,
+            "id": 50038,
             "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 1,
-              "rank": 2181,
-              "rank_date": "2026-12-28",
-              "system": "itf_mt"
-            },
-            "name": "Amine Fahim",
+            "itf_ranking": null,
+            "name": "Sean Hill",
             "ranking": null,
-            "ranking_checked_at": "2026-12-30T15:46:16.438044Z",
+            "ranking_checked_at": null,
             "ranking_movement": null,
             "ranking_points": null,
-            "ranking_status": "unranked",
+            "ranking_status": "unverified",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "usa",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 50039,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Aaron Sandler",
+            "ranking": null,
+            "ranking_checked_at": null,
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unverified",
             "tour": "atp"
           }
         },
         "result_restated_at": null,
         "result_version": 1,
-        "round": "M25 Marrakech 2 - 1/16-finals",
-        "round_code": "R32",
+        "round": null,
+        "round_code": null,
         "round_label": null,
-        "scheduled_time": "2026-12-30T16:00:00Z",
+        "scheduled_time": "2026-12-30T21:50:00Z",
         "score": {
-          "accepted_at": "2026-12-30T16:06:06.549427Z",
-          "age_seconds": 16,
+          "accepted_at": "2026-12-30T22:05:29.692040Z",
+          "age_seconds": 30,
           "changing_sources_count": 1,
-          "corroborated": false,
-          "corroborated_age_seconds": null,
+          "corroborated": true,
+          "corroborated_age_seconds": 5,
           "deciding_match_tiebreak_next": false,
           "deciding_set": {
-            "basis": "inferred",
+            "basis": "default",
             "rule": "full_set"
           },
           "games": [
@@ -1283,43 +840,43 @@
               0
             ],
             [
-              0
+              1
             ]
           ],
           "is_tiebreak": false,
-          "observed_age_seconds": 0,
+          "observed_age_seconds": 5,
           "origin": "observed",
           "points": [
-            "30",
+            "AD",
             "40"
           ],
-          "received_at": "2026-12-30T16:06:06.316442Z",
-          "sequence": 7,
-          "server": 2,
+          "received_at": "2026-12-30T22:05:29.500993Z",
+          "sequence": 3,
+          "server": 1,
           "sets": [
             0,
             0
           ],
           "sources_count": 2,
           "stale": false,
-          "timestamp": "2026-12-30T16:06:22.944857Z"
+          "timestamp": "2026-12-30T22:05:54.417375Z"
         },
         "status": "live",
-        "surface": "clay",
-        "tier": "itf_m25",
+        "surface": null,
+        "tier": "utr",
         "tier_source": "name",
-        "tour": "itf",
-        "tournament": "M25 Marrakech 2",
-        "tournament_id": "15631",
-        "updated_at": "2026-12-30T16:02:35.463060Z"
+        "tour": null,
+        "tournament": "UTR PTT Philadelphia Men 01 Event 1, Group D",
+        "tournament_id": null,
+        "updated_at": "2026-12-30T22:04:48.326004Z"
       }
     ],
     "meta": {
-      "count": 10,
+      "count": 7,
       "has_more": false,
       "limit": 200,
       "offset": 0,
-      "total": 10
+      "total": 7
     }
   }
 }
