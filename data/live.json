@@ -1,183 +1,31 @@
 {
-  "retrieved_at_utc": "2027-01-01T08:20:07.644159+00:00",
+  "retrieved_at_utc": "2027-01-01T17:25:20.714409+00:00",
   "source": "Live Tennis API",
   "status_requested": "live",
   "data": {
     "data": [
       {
         "court": null,
-        "created_at": "2026-12-25T09:30:20.908567Z",
-        "draw": null,
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": null,
-        "has_analysis": false,
-        "has_market": false,
-        "id": 234986,
-        "indoor": false,
-        "is_doubles": false,
-        "is_qualifying": null,
-        "live_at": "2027-01-01T04:24:16.023164Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": null,
-            "country": null,
-            "data_completeness": {
-              "known": 0,
-              "missing": [
-                "backhand",
-                "birthday",
-                "country",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 36150,
-            "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Croatia",
-            "ranking": null,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "atp"
-          },
-          "p2": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": null,
-            "country": null,
-            "data_completeness": {
-              "known": 0,
-              "missing": [
-                "backhand",
-                "birthday",
-                "country",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 36192,
-            "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Kazakhstan",
-            "ranking": null,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "atp"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": null,
-        "round_code": null,
-        "round_label": null,
-        "scheduled_time": "2027-01-01T02:10:00Z",
-        "score": {
-          "accepted_at": "2027-01-01T07:00:16.679300Z",
-          "age_seconds": 4789,
-          "changing_sources_count": 0,
-          "corroborated": false,
-          "corroborated_age_seconds": null,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "default",
-            "rule": "full_set"
-          },
-          "games": [
-            [],
-            []
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 81,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2027-01-01T07:00:16.473785Z",
-          "sequence": 7,
-          "server": null,
-          "sets": [
-            1,
-            1
-          ],
-          "sources_count": 0,
-          "stale": true,
-          "timestamp": "2027-01-01T08:18:45.303866Z"
-        },
-        "status": "live",
-        "surface": "hard",
-        "tier": "united_cup",
-        "tier_source": "name",
-        "tour": null,
-        "tournament": "United Cup Teams",
-        "tournament_id": "8454",
-        "updated_at": "2027-01-01T08:14:35.196176Z"
-      },
-      {
-        "court": null,
-        "created_at": "2027-01-01T08:03:58.355426Z",
+        "created_at": "2027-01-01T15:20:56.726170Z",
         "draw": "singles",
         "event_status": null,
         "event_status_updated_at": null,
         "format": "BO3",
-        "gender": "women",
-        "has_analysis": false,
+        "gender": "men",
+        "has_analysis": true,
         "has_market": true,
-        "id": 235910,
+        "id": 235947,
         "indoor": null,
         "is_doubles": false,
         "is_qualifying": null,
-        "live_at": "2027-01-01T08:03:58.354229Z",
+        "live_at": "2027-01-01T15:20:56.725392Z",
         "outcome": null,
         "players": {
           "p1": {
-            "archive_player_id": 216158,
+            "archive_player_id": null,
             "backhand": null,
-            "birthday": "2001-08-06",
-            "country": "jpn",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 2962,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 6,
-              "rank": 778,
-              "rank_date": "2026-12-28",
-              "system": "itf_wt"
-            },
-            "name": "Mana Kawamura",
-            "ranking": 819,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          },
-          "p2": {
-            "archive_player_id": 222140,
-            "backhand": null,
-            "birthday": "2002-09-12",
-            "country": "jpn",
+            "birthday": "2006-07-03",
+            "country": "mex",
             "data_completeness": {
               "known": 2,
               "missing": [
@@ -188,17 +36,556 @@
               "of": 5
             },
             "hand": null,
-            "id": 27073,
+            "id": 18481,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Santiago Valle",
+            "ranking": null,
+            "ranking_checked_at": "2027-01-01T17:13:47.001750Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "usa",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 47862,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Jack Di Menna",
+            "ranking": null,
+            "ranking_checked_at": "2027-01-01T17:13:47.494906Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Final",
+        "round_code": "F",
+        "round_label": null,
+        "scheduled_time": "2027-01-01T15:00:00Z",
+        "score": {
+          "accepted_at": "2027-01-01T17:12:15.667402Z",
+          "age_seconds": 783,
+          "changing_sources_count": 0,
+          "corroborated": true,
+          "corroborated_age_seconds": 466,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              6,
+              5
+            ],
+            [
+              4,
+              4
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 466,
+          "origin": "observed",
+          "points": [
+            "15",
+            "0"
+          ],
+          "received_at": "2027-01-01T17:12:15.646409Z",
+          "sequence": 40,
+          "server": 2,
+          "sets": [
+            1,
+            0
+          ],
+          "sources_count": 0,
+          "stale": true,
+          "timestamp": "2027-01-01T17:16:08.093074Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Philadelphia Men 01 Event 2, 5-8 Playoff",
+        "tournament_id": null,
+        "updated_at": "2027-01-01T17:15:10.305089Z"
+      },
+      {
+        "court": null,
+        "created_at": "2027-01-01T15:20:56.623022Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": false,
+        "id": 235946,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2027-01-01T15:20:56.621919Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 214002,
+            "backhand": null,
+            "birthday": "2004-01-03",
+            "country": "usa",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 24920,
             "is_doubles_team": false,
             "itf_ranking": {
-              "points": 6,
-              "rank": 762,
+              "points": 3,
+              "rank": 1444,
+              "rank_date": "2026-05-25",
+              "system": "itf_mt"
+            },
+            "name": "Evan Wen",
+            "ranking": null,
+            "ranking_checked_at": "2027-01-01T17:13:47.001750Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "usa",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 37782,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Harrison Lee",
+            "ranking": null,
+            "ranking_checked_at": "2027-01-01T17:13:47.494906Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Final",
+        "round_code": "F",
+        "round_label": null,
+        "scheduled_time": "2027-01-01T15:00:00Z",
+        "score": {
+          "accepted_at": "2027-01-01T17:11:08.352083Z",
+          "age_seconds": 850,
+          "changing_sources_count": 0,
+          "corroborated": true,
+          "corroborated_age_seconds": 690,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              7,
+              5
+            ],
+            [
+              6,
+              4
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 690,
+          "origin": "observed",
+          "points": [
+            "AD",
+            "40"
+          ],
+          "received_at": "2027-01-01T17:11:08.303199Z",
+          "sequence": 139,
+          "server": 1,
+          "sets": [
+            1,
+            0
+          ],
+          "sources_count": 0,
+          "stale": true,
+          "timestamp": "2027-01-01T17:12:47.855032Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Philadelphia Men 01 Event 2, 13-16 Playoff",
+        "tournament_id": null,
+        "updated_at": "2027-01-01T17:04:51.693125Z"
+      },
+      {
+        "court": null,
+        "created_at": "2027-01-01T15:41:37.271917Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": true,
+        "has_market": true,
+        "id": 235950,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2027-01-01T15:41:37.270694Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 212584,
+            "backhand": null,
+            "birthday": "2005-02-03",
+            "country": "aze",
+            "data_completeness": {
+              "known": 3,
+              "missing": [
+                "backhand",
+                "hand"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 10853,
+            "is_doubles_team": false,
+            "itf_ranking": {
+              "points": 4,
+              "rank": 1266,
               "rank_date": "2026-12-28",
+              "system": "itf_mt"
+            },
+            "name": "Kanan Gasimov",
+            "ranking": 2013,
+            "ranking_checked_at": "2027-01-01T17:13:47.001750Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "usa",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 12678,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Drew Hedgecoe",
+            "ranking": null,
+            "ranking_checked_at": "2027-01-01T17:13:47.494906Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Final",
+        "round_code": "F",
+        "round_label": null,
+        "scheduled_time": "2027-01-01T15:30:00Z",
+        "score": {
+          "accepted_at": "2027-01-01T17:25:17.603365Z",
+          "age_seconds": 1,
+          "changing_sources_count": 1,
+          "corroborated": false,
+          "corroborated_age_seconds": null,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              0,
+              6,
+              2
+            ],
+            [
+              6,
+              2,
+              4
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 1,
+          "origin": "observed",
+          "points": [
+            "40",
+            "30"
+          ],
+          "received_at": "2027-01-01T17:25:17.478309Z",
+          "sequence": 172,
+          "server": 2,
+          "sets": [
+            1,
+            1
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2027-01-01T17:25:17.603362Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Waco Men 01, 17-20 Playoffs",
+        "tournament_id": null,
+        "updated_at": "2027-01-01T17:15:10.375162Z"
+      },
+      {
+        "court": null,
+        "created_at": "2027-01-01T15:41:37.335557Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": true,
+        "has_market": true,
+        "id": 235951,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2027-01-01T15:41:37.334725Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 209280,
+            "backhand": null,
+            "birthday": "2004-05-20",
+            "country": "rsa",
+            "data_completeness": {
+              "known": 4,
+              "missing": [
+                "backhand"
+              ],
+              "of": 5
+            },
+            "hand": "R",
+            "id": 1655,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Devin Badenhorst",
+            "ranking": 1057,
+            "ranking_checked_at": "2027-01-01T17:13:47.001750Z",
+            "ranking_movement": "up",
+            "ranking_points": 18,
+            "ranking_status": "ranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": 214064,
+            "backhand": null,
+            "birthday": "2008-05-17",
+            "country": "usa",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 40677,
+            "is_doubles_team": false,
+            "itf_ranking": {
+              "points": 2,
+              "rank": 1781,
+              "rank_date": "2026-05-25",
+              "system": "itf_mt"
+            },
+            "name": "Saahil Gupte",
+            "ranking": null,
+            "ranking_checked_at": "2027-01-01T17:13:47.494906Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Semifinals",
+        "round_code": "SF",
+        "round_label": null,
+        "scheduled_time": "2027-01-01T15:30:00Z",
+        "score": {
+          "accepted_at": "2027-01-01T17:25:18.572088Z",
+          "age_seconds": 0,
+          "changing_sources_count": 1,
+          "corroborated": false,
+          "corroborated_age_seconds": null,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              6,
+              5
+            ],
+            [
+              7,
+              4
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 0,
+          "origin": "observed",
+          "points": [
+            "40",
+            "40"
+          ],
+          "received_at": "2027-01-01T17:25:18.360646Z",
+          "sequence": 150,
+          "server": 1,
+          "sets": [
+            0,
+            1
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2027-01-01T17:25:18.572082Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Waco Men 01, 5-8 Playoffs",
+        "tournament_id": null,
+        "updated_at": "2027-01-01T17:15:10.381968Z"
+      },
+      {
+        "court": null,
+        "created_at": "2027-01-01T15:41:37.375767Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "women",
+        "has_analysis": true,
+        "has_market": true,
+        "id": 235952,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2027-01-01T15:41:37.374404Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 260434,
+            "backhand": null,
+            "birthday": "2004-07-24",
+            "country": "pol",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 12643,
+            "is_doubles_team": false,
+            "itf_ranking": {
+              "points": 2,
+              "rank": 1511,
+              "rank_date": "2026-05-25",
               "system": "itf_wt"
             },
-            "name": "Mua Shigeta",
+            "name": "Zuzanna Kubacha",
             "ranking": null,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
+            "ranking_checked_at": "2027-01-01T17:13:47.001750Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "wta"
+          },
+          "p2": {
+            "archive_player_id": 260756,
+            "backhand": null,
+            "birthday": "2007-04-13",
+            "country": "usa",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 12655,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Kenna Erickson",
+            "ranking": null,
+            "ranking_checked_at": "2027-01-01T17:13:47.494906Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -207,16 +594,412 @@
         },
         "result_restated_at": null,
         "result_version": 1,
+        "round": "Semifinals",
+        "round_code": "SF",
+        "round_label": null,
+        "scheduled_time": "2027-01-01T15:30:00Z",
+        "score": {
+          "accepted_at": "2027-01-01T17:24:32.438923Z",
+          "age_seconds": 46,
+          "changing_sources_count": 1,
+          "corroborated": true,
+          "corroborated_age_seconds": 9,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              6,
+              6
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 5,
+          "origin": "observed",
+          "points": [
+            "0",
+            "0"
+          ],
+          "received_at": "2027-01-01T17:24:32.274536Z",
+          "sequence": 130,
+          "server": 2,
+          "sets": [
+            1,
+            0
+          ],
+          "sources_count": 3,
+          "stale": false,
+          "timestamp": "2027-01-01T17:25:13.547569Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Waco Women 01, 1-4 Playoffs",
+        "tournament_id": null,
+        "updated_at": "2027-01-01T17:15:10.397137Z"
+      },
+      {
+        "court": null,
+        "created_at": "2027-01-01T15:41:37.487826Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "women",
+        "has_analysis": true,
+        "has_market": true,
+        "id": 235954,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2027-01-01T15:41:37.486056Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 238196,
+            "backhand": null,
+            "birthday": "2006-09-04",
+            "country": "isr",
+            "data_completeness": {
+              "known": 3,
+              "missing": [
+                "backhand",
+                "hand"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 12672,
+            "is_doubles_team": false,
+            "itf_ranking": null,
+            "name": "Alian Zack",
+            "ranking": 1375,
+            "ranking_checked_at": "2027-01-01T17:13:47.001750Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "wta"
+          },
+          "p2": {
+            "archive_player_id": 270468,
+            "backhand": null,
+            "birthday": "2009-04-29",
+            "country": "usa",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 35703,
+            "is_doubles_team": false,
+            "itf_ranking": {
+              "points": 5,
+              "rank": 867,
+              "rank_date": "2026-12-28",
+              "system": "itf_wt"
+            },
+            "name": "Nadia Elle Valdez",
+            "ranking": null,
+            "ranking_checked_at": "2027-01-01T17:13:47.494906Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "wta"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Semifinals",
+        "round_code": "SF",
+        "round_label": null,
+        "scheduled_time": "2027-01-01T15:30:00Z",
+        "score": {
+          "accepted_at": "2027-01-01T17:25:14.102431Z",
+          "age_seconds": 4,
+          "changing_sources_count": 2,
+          "corroborated": false,
+          "corroborated_age_seconds": null,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              6,
+              4,
+              1
+            ],
+            [
+              2,
+              6,
+              1
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 4,
+          "origin": "observed",
+          "points": [
+            "0",
+            "0"
+          ],
+          "received_at": "2027-01-01T17:25:14.017557Z",
+          "sequence": 27,
+          "server": 1,
+          "sets": [
+            1,
+            1
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2027-01-01T17:25:14.102427Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Waco Women 01, 5-8 Playoffs",
+        "tournament_id": null,
+        "updated_at": "2027-01-01T17:15:10.451851Z"
+      },
+      {
+        "court": null,
+        "created_at": "2027-01-01T16:54:26.238818Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": true,
+        "id": 235961,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2027-01-01T16:54:26.237765Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "2004-12-15",
+            "country": "usa",
+            "data_completeness": {
+              "known": 3,
+              "missing": [
+                "backhand",
+                "hand"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 12593,
+            "is_doubles_team": false,
+            "itf_ranking": {
+              "points": 2,
+              "rank": 2009,
+              "rank_date": "2026-12-28",
+              "system": "itf_mt"
+            },
+            "name": "Colson Wells",
+            "ranking": 2035,
+            "ranking_checked_at": "2027-01-01T17:13:47.001750Z",
+            "ranking_movement": "up",
+            "ranking_points": 1,
+            "ranking_status": "ranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": "2004-01-27",
+            "country": "usa",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 32408,
+            "is_doubles_team": false,
+            "itf_ranking": {
+              "points": 1,
+              "rank": 2181,
+              "rank_date": "2026-12-28",
+              "system": "itf_mt"
+            },
+            "name": "Luka Butera",
+            "ranking": null,
+            "ranking_checked_at": "2027-01-01T17:13:47.494906Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
         "round": null,
         "round_code": null,
         "round_label": null,
-        "scheduled_time": "2027-01-01T05:30:00Z",
+        "scheduled_time": "2027-01-01T16:40:00Z",
         "score": {
-          "accepted_at": "2027-01-01T08:19:49.640115Z",
-          "age_seconds": 16,
+          "accepted_at": "2027-01-01T17:23:30.318180Z",
+          "age_seconds": 108,
           "changing_sources_count": 1,
           "corroborated": true,
-          "corroborated_age_seconds": 0,
+          "corroborated_age_seconds": 6,
+          "deciding_match_tiebreak_next": false,
+          "deciding_set": {
+            "basis": "default",
+            "rule": "full_set"
+          },
+          "games": [
+            [
+              6
+            ],
+            [
+              5
+            ]
+          ],
+          "is_tiebreak": false,
+          "observed_age_seconds": 5,
+          "origin": "observed",
+          "points": [
+            "0",
+            "0"
+          ],
+          "received_at": "2027-01-01T17:23:30.205854Z",
+          "sequence": 45,
+          "server": 2,
+          "sets": [
+            0,
+            0
+          ],
+          "sources_count": 2,
+          "stale": false,
+          "timestamp": "2027-01-01T17:25:13.110331Z"
+        },
+        "status": "live",
+        "surface": null,
+        "tier": "utr",
+        "tier_source": "name",
+        "tour": null,
+        "tournament": "UTR PTT Philadelphia Men 01 Event 1, Group A",
+        "tournament_id": null,
+        "updated_at": "2027-01-01T17:15:10.235829Z"
+      },
+      {
+        "court": null,
+        "created_at": "2027-01-01T17:15:10.361549Z",
+        "draw": "singles",
+        "event_status": null,
+        "event_status_updated_at": null,
+        "format": "BO3",
+        "gender": "men",
+        "has_analysis": false,
+        "has_market": false,
+        "id": 235963,
+        "indoor": null,
+        "is_doubles": false,
+        "is_qualifying": null,
+        "live_at": "2027-01-01T17:15:10.360449Z",
+        "outcome": null,
+        "players": {
+          "p1": {
+            "archive_player_id": 213606,
+            "backhand": null,
+            "birthday": "2008-03-24",
+            "country": "usa",
+            "data_completeness": {
+              "known": 2,
+              "missing": [
+                "backhand",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 12677,
+            "is_doubles_team": false,
+            "itf_ranking": {
+              "points": 4,
+              "rank": 1235,
+              "rank_date": "2026-12-28",
+              "system": "itf_mt"
+            },
+            "name": "James Quattro",
+            "ranking": null,
+            "ranking_checked_at": "2027-01-01T05:42:26.564058Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          },
+          "p2": {
+            "archive_player_id": null,
+            "backhand": null,
+            "birthday": null,
+            "country": "usa",
+            "data_completeness": {
+              "known": 1,
+              "missing": [
+                "backhand",
+                "birthday",
+                "hand",
+                "ranking"
+              ],
+              "of": 5
+            },
+            "hand": null,
+            "id": 39021,
+            "is_doubles_team": false,
+            "itf_ranking": {
+              "points": 65,
+              "rank": 1211,
+              "rank_date": "2026-12-28",
+              "system": "itf_jt"
+            },
+            "name": "Joseph Lee",
+            "ranking": null,
+            "ranking_checked_at": "2026-12-31T23:43:36.758669Z",
+            "ranking_movement": null,
+            "ranking_points": null,
+            "ranking_status": "unranked",
+            "tour": "atp"
+          }
+        },
+        "result_restated_at": null,
+        "result_version": 1,
+        "round": "Final",
+        "round_code": "F",
+        "round_label": null,
+        "scheduled_time": "2027-01-01T17:00:00Z",
+        "score": {
+          "accepted_at": "2027-01-01T17:25:14.100479Z",
+          "age_seconds": 4,
+          "changing_sources_count": 1,
+          "corroborated": false,
+          "corroborated_age_seconds": null,
           "deciding_match_tiebreak_next": false,
           "deciding_set": {
             "basis": "default",
@@ -231,188 +1014,54 @@
             ]
           ],
           "is_tiebreak": false,
-          "observed_age_seconds": 0,
+          "observed_age_seconds": 4,
           "origin": "observed",
           "points": [
-            "40",
+            "0",
             "0"
           ],
-          "received_at": "2027-01-01T08:19:49.145021Z",
-          "sequence": 25,
-          "server": 2,
+          "received_at": "2027-01-01T17:25:14.018192Z",
+          "sequence": 4,
+          "server": 1,
           "sets": [
             0,
             0
           ],
           "sources_count": 2,
           "stale": false,
-          "timestamp": "2027-01-01T08:20:06.245044Z"
+          "timestamp": "2027-01-01T17:25:14.100472Z"
         },
         "status": "live",
         "surface": null,
         "tier": "utr",
         "tier_source": "name",
         "tour": null,
-        "tournament": "UTR PTT Saitama Women 01, Group B",
+        "tournament": "UTR PTT Waco Men 01, 13-16 Playoffs",
         "tournament_id": null,
-        "updated_at": "2027-01-01T08:14:25.353049Z"
+        "updated_at": "2027-01-01T17:15:10.364571Z"
       },
       {
         "court": null,
-        "created_at": "2027-01-01T07:22:46.140336Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "women",
-        "has_analysis": false,
-        "has_market": true,
-        "id": 235905,
-        "indoor": null,
-        "is_doubles": false,
-        "is_qualifying": null,
-        "live_at": "2027-01-01T07:22:46.139171Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 263879,
-            "backhand": null,
-            "birthday": "2008-04-18",
-            "country": "jpn",
-            "data_completeness": {
-              "known": 2,
-              "missing": [
-                "backhand",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 2957,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 5,
-              "rank": 916,
-              "rank_date": "2026-12-28",
-              "system": "itf_wt"
-            },
-            "name": "Yuna Sugiyama",
-            "ranking": null,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          },
-          "p2": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": "2011-01-12",
-            "country": "jpn",
-            "data_completeness": {
-              "known": 2,
-              "missing": [
-                "backhand",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 50032,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 35.25,
-              "rank": 1814,
-              "rank_date": "2026-12-28",
-              "system": "itf_jt"
-            },
-            "name": "Aoi Yoshida",
-            "ranking": null,
-            "ranking_checked_at": "2027-01-01T08:13:47.322794Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": null,
-        "round_code": null,
-        "round_label": null,
-        "scheduled_time": "2027-01-01T07:10:00Z",
-        "score": {
-          "accepted_at": "2027-01-01T08:17:19.121610Z",
-          "age_seconds": 167,
-          "changing_sources_count": 1,
-          "corroborated": true,
-          "corroborated_age_seconds": 22,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "default",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              6,
-              0
-            ],
-            [
-              4,
-              1
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 0,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2027-01-01T08:17:19.027105Z",
-          "sequence": 17,
-          "server": 1,
-          "sets": [
-            1,
-            0
-          ],
-          "sources_count": 2,
-          "stale": true,
-          "timestamp": "2027-01-01T08:20:06.159805Z"
-        },
-        "status": "live",
-        "surface": null,
-        "tier": "utr",
-        "tier_source": "name",
-        "tour": null,
-        "tournament": "UTR PTT Saitama Women 01, Group C",
-        "tournament_id": null,
-        "updated_at": "2027-01-01T08:14:25.374019Z"
-      },
-      {
-        "court": null,
-        "created_at": "2027-01-01T07:33:00.454205Z",
+        "created_at": "2027-01-01T17:15:10.290899Z",
         "draw": "singles",
         "event_status": null,
         "event_status_updated_at": null,
         "format": "BO3",
         "gender": "men",
         "has_analysis": false,
-        "has_market": false,
-        "id": 235907,
+        "has_market": true,
+        "id": 235962,
         "indoor": null,
         "is_doubles": false,
         "is_qualifying": null,
-        "live_at": "2027-01-01T07:33:00.453437Z",
+        "live_at": "2027-01-01T17:15:10.289672Z",
         "outcome": null,
         "players": {
           "p1": {
             "archive_player_id": null,
             "backhand": null,
-            "birthday": "1990-04-17",
-            "country": "jpn",
+            "birthday": "2008-01-01",
+            "country": "usa",
             "data_completeness": {
               "known": 2,
               "missing": [
@@ -423,12 +1072,17 @@
               "of": 5
             },
             "hand": null,
-            "id": 30490,
+            "id": 12287,
             "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Eita Suzuki",
+            "itf_ranking": {
+              "points": 2,
+              "rank": 1889,
+              "rank_date": "2026-12-28",
+              "system": "itf_mt"
+            },
+            "name": "Sean Grosman",
             "ranking": null,
-            "ranking_checked_at": "2027-01-01T08:13:47.322794Z",
+            "ranking_checked_at": "2027-01-01T05:42:26.564058Z",
             "ranking_movement": null,
             "ranking_points": null,
             "ranking_status": "unranked",
@@ -437,8 +1091,8 @@
           "p2": {
             "archive_player_id": null,
             "backhand": null,
-            "birthday": "2008-04-21",
-            "country": "jpn",
+            "birthday": "2004-10-04",
+            "country": "usa",
             "data_completeness": {
               "known": 2,
               "missing": [
@@ -449,20 +1103,15 @@
               "of": 5
             },
             "hand": null,
-            "id": 31620,
+            "id": 12856,
             "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 11.25,
-              "rank": 2855,
-              "rank_date": "2026-11-23",
-              "system": "itf_jt"
-            },
-            "name": "Shotaro Yamamoto",
+            "itf_ranking": null,
+            "name": "Alexander Aney",
             "ranking": null,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
+            "ranking_checked_at": "2026-12-31T17:12:23.541183Z",
             "ranking_movement": null,
             "ranking_points": null,
-            "ranking_status": "unverified",
+            "ranking_status": "unranked",
             "tour": "atp"
           }
         },
@@ -471,633 +1120,16 @@
         "round": null,
         "round_code": null,
         "round_label": null,
-        "scheduled_time": "2027-01-01T07:15:00Z",
+        "scheduled_time": "2027-01-01T17:05:00Z",
         "score": {
-          "accepted_at": "2027-01-01T08:19:43.356647Z",
-          "age_seconds": 22,
-          "changing_sources_count": 1,
-          "corroborated": true,
-          "corroborated_age_seconds": 0,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "default",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              4,
-              0
-            ],
-            [
-              6,
-              0
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 0,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2027-01-01T08:19:43.115804Z",
-          "sequence": 56,
-          "server": 2,
-          "sets": [
-            0,
-            1
-          ],
-          "sources_count": 2,
-          "stale": false,
-          "timestamp": "2027-01-01T08:20:00.054998Z"
-        },
-        "status": "live",
-        "surface": null,
-        "tier": "utr",
-        "tier_source": "name",
-        "tour": null,
-        "tournament": "UTR PTT Saitama Men 01, Group A",
-        "tournament_id": null,
-        "updated_at": "2027-01-01T08:14:25.278013Z"
-      },
-      {
-        "court": null,
-        "created_at": "2027-01-01T07:33:00.522250Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "women",
-        "has_analysis": false,
-        "has_market": true,
-        "id": 235908,
-        "indoor": null,
-        "is_doubles": false,
-        "is_qualifying": null,
-        "live_at": "2027-01-01T07:33:00.521426Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 201612,
-            "backhand": null,
-            "birthday": "1982-07-05",
-            "country": "jpn",
-            "data_completeness": {
-              "known": 4,
-              "missing": [
-                "backhand"
-              ],
-              "of": 5
-            },
-            "hand": "R",
-            "id": 2625,
-            "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Junri Namigata",
-            "ranking": 1159,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          },
-          "p2": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": null,
-            "country": "jpn",
-            "data_completeness": {
-              "known": 1,
-              "missing": [
-                "backhand",
-                "birthday",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 50028,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 297.5,
-              "rank": 333,
-              "rank_date": "2026-12-28",
-              "system": "itf_jt"
-            },
-            "name": "Nanayo Wada",
-            "ranking": null,
-            "ranking_checked_at": "2027-01-01T08:13:47.322794Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": null,
-        "round_code": null,
-        "round_label": null,
-        "scheduled_time": "2027-01-01T07:20:00Z",
-        "score": {
-          "accepted_at": "2027-01-01T08:19:06.500487Z",
-          "age_seconds": 59,
-          "changing_sources_count": 1,
-          "corroborated": true,
-          "corroborated_age_seconds": 22,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "default",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              6,
-              1
-            ],
-            [
-              4,
-              1
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 0,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2027-01-01T08:19:06.434837Z",
-          "sequence": 16,
-          "server": 2,
-          "sets": [
-            1,
-            0
-          ],
-          "sources_count": 2,
-          "stale": false,
-          "timestamp": "2027-01-01T08:20:06.165103Z"
-        },
-        "status": "live",
-        "surface": null,
-        "tier": "utr",
-        "tier_source": "name",
-        "tour": null,
-        "tournament": "UTR PTT Saitama Women 01, Group B",
-        "tournament_id": null,
-        "updated_at": "2027-01-01T08:14:25.366719Z"
-      },
-      {
-        "court": null,
-        "created_at": "2027-01-01T07:43:18.274290Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "women",
-        "has_analysis": false,
-        "has_market": true,
-        "id": 235909,
-        "indoor": null,
-        "is_doubles": false,
-        "is_qualifying": null,
-        "live_at": "2027-01-01T07:43:18.273100Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 265663,
-            "backhand": null,
-            "birthday": "2006-03-18",
-            "country": "jpn",
-            "data_completeness": {
-              "known": 2,
-              "missing": [
-                "backhand",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 2852,
-            "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Ayane Tosaka",
-            "ranking": null,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          },
-          "p2": {
-            "archive_player_id": 216323,
-            "backhand": null,
-            "birthday": "1993-08-02",
-            "country": "jpn",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 21007,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 1,
-              "rank": 2059,
-              "rank_date": "2026-12-28",
-              "system": "itf_wt"
-            },
-            "name": "Michiru Furuya",
-            "ranking": 1090,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "wta"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": null,
-        "round_code": null,
-        "round_label": null,
-        "scheduled_time": "2027-01-01T07:25:00Z",
-        "score": {
-          "accepted_at": "2027-01-01T08:18:19.765809Z",
-          "age_seconds": 106,
-          "changing_sources_count": 1,
-          "corroborated": true,
-          "corroborated_age_seconds": 22,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "default",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              5
-            ],
-            [
-              5
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 0,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2027-01-01T08:18:19.673180Z",
-          "sequence": 14,
-          "server": 1,
-          "sets": [
-            0,
-            0
-          ],
-          "sources_count": 2,
-          "stale": false,
-          "timestamp": "2027-01-01T08:20:06.176379Z"
-        },
-        "status": "live",
-        "surface": null,
-        "tier": "utr",
-        "tier_source": "name",
-        "tour": null,
-        "tournament": "UTR PTT Saitama Women 01, Group D",
-        "tournament_id": null,
-        "updated_at": "2027-01-01T08:14:25.380962Z"
-      },
-      {
-        "court": null,
-        "created_at": "2027-01-01T07:12:29.882564Z",
-        "draw": "doubles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": null,
-        "has_analysis": false,
-        "has_market": false,
-        "id": 235904,
-        "indoor": false,
-        "is_doubles": true,
-        "is_qualifying": null,
-        "live_at": "2027-01-01T07:30:08.303779Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": null,
-            "country": null,
-            "data_completeness": {
-              "known": null,
-              "missing": [],
-              "note": "doubles team — per-player profile fields do not apply",
-              "of": null
-            },
-            "hand": null,
-            "id": 50040,
-            "is_doubles_team": true,
-            "itf_ranking": null,
-            "name": "Pavic / Vekic",
-            "ranking": null,
-            "ranking_checked_at": null,
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": null,
-            "tour": null
-          },
-          "p2": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": null,
-            "country": null,
-            "data_completeness": {
-              "known": null,
-              "missing": [],
-              "note": "doubles team — per-player profile fields do not apply",
-              "of": null
-            },
-            "hand": null,
-            "id": 50045,
-            "is_doubles_team": true,
-            "itf_ranking": null,
-            "name": "Kulambayeva / Shevchenko",
-            "ranking": null,
-            "ranking_checked_at": null,
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": null,
-            "tour": null
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": null,
-        "round_code": null,
-        "round_label": null,
-        "scheduled_time": "2027-01-01T07:25:00Z",
-        "score": {
-          "accepted_at": "2027-01-01T08:20:06.280428Z",
-          "age_seconds": 0,
-          "changing_sources_count": 1,
-          "corroborated": false,
-          "corroborated_age_seconds": null,
-          "deciding_match_tiebreak_next": null,
-          "deciding_set": null,
-          "games": [
-            [
-              6,
-              1
-            ],
-            [
-              4,
-              3
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 0,
-          "origin": "observed",
-          "points": [
-            "15",
-            "40"
-          ],
-          "received_at": "2027-01-01T08:20:06.162515Z",
-          "sequence": 72,
-          "server": 2,
-          "sets": [
-            1,
-            0
-          ],
-          "sources_count": 1,
-          "stale": false,
-          "timestamp": "2027-01-01T08:20:06.280420Z"
-        },
-        "status": "live",
-        "surface": "hard",
-        "tier": "united_cup",
-        "tier_source": "name",
-        "tour": null,
-        "tournament": "United Cup",
-        "tournament_id": "8467",
-        "updated_at": "2027-01-01T08:14:35.127909Z"
-      },
-      {
-        "court": "Centre Court",
-        "created_at": "2026-12-31T09:21:06.023687Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "women",
-        "has_analysis": false,
-        "has_market": true,
-        "id": 235772,
-        "indoor": false,
-        "is_doubles": false,
-        "is_qualifying": false,
-        "live_at": "2027-01-01T07:41:42.296436Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 230870,
-            "backhand": 2,
-            "birthday": "2005-02-14",
-            "country": "ger",
-            "data_completeness": {
-              "known": 5,
-              "missing": [],
-              "of": 5
-            },
-            "hand": "R",
-            "id": 284,
-            "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Ella Seidel",
-            "ranking": 231,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
-            "ranking_movement": "same",
-            "ranking_points": 330,
-            "ranking_status": "ranked",
-            "tour": "wta"
-          },
-          "p2": {
-            "archive_player_id": 220842,
-            "backhand": null,
-            "birthday": "2001-12-12",
-            "country": "ind",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 13296,
-            "is_doubles_team": false,
-            "itf_ranking": null,
-            "name": "Shrivalli Rashmikaa Bhamidipaty",
-            "ranking": 814,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
-            "ranking_movement": "down",
-            "ranking_points": 37,
-            "ranking_status": "ranked",
-            "tour": "wta"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": "W35 Pune 2 - Quarter-finals",
-        "round_code": "QF",
-        "round_label": null,
-        "scheduled_time": "2027-01-01T07:40:00Z",
-        "score": {
-          "accepted_at": "2027-01-01T08:19:06.669301Z",
-          "age_seconds": 59,
-          "changing_sources_count": 1,
-          "corroborated": true,
-          "corroborated_age_seconds": 0,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "inferred",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              3
-            ],
-            [
-              4
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 0,
-          "origin": "observed",
-          "points": [
-            "0",
-            "0"
-          ],
-          "received_at": "2027-01-01T08:19:06.584383Z",
-          "sequence": 55,
-          "server": 1,
-          "sets": [
-            0,
-            0
-          ],
-          "sources_count": 2,
-          "stale": false,
-          "timestamp": "2027-01-01T08:19:06.669296Z"
-        },
-        "status": "live",
-        "surface": "hard",
-        "tier": "itf_w35",
-        "tier_source": "name",
-        "tour": "itf",
-        "tournament": "W35 Pune 2",
-        "tournament_id": "15628",
-        "updated_at": "2027-01-01T08:14:27.960564Z"
-      },
-      {
-        "court": "Court 1",
-        "created_at": "2026-12-31T09:21:05.753540Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "women",
-        "has_analysis": false,
-        "has_market": true,
-        "id": 235770,
-        "indoor": false,
-        "is_doubles": false,
-        "is_qualifying": false,
-        "live_at": "2027-01-01T07:59:41.192634Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 269870,
-            "backhand": null,
-            "birthday": "2007-03-01",
-            "country": "rus",
-            "data_completeness": {
-              "known": 4,
-              "missing": [
-                "backhand"
-              ],
-              "of": 5
-            },
-            "hand": "L",
-            "id": 2431,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 1,
-              "rank": 1860,
-              "rank_date": "2026-05-25",
-              "system": "itf_wt"
-            },
-            "name": "Victoria Milovanova",
-            "ranking": 421,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
-            "ranking_movement": "down",
-            "ranking_points": 145,
-            "ranking_status": "ranked",
-            "tour": "wta"
-          },
-          "p2": {
-            "archive_player_id": 261015,
-            "backhand": null,
-            "birthday": "2007-08-05",
-            "country": "rus",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 2943,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 3,
-              "rank": 1126,
-              "rank_date": "2026-12-28",
-              "system": "itf_wt"
-            },
-            "name": "Maria Golovina",
-            "ranking": 365,
-            "ranking_checked_at": "2027-01-01T08:13:46.973016Z",
-            "ranking_movement": "up",
-            "ranking_points": 179,
-            "ranking_status": "ranked",
-            "tour": "wta"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": "W35 Pune 2 - Quarter-finals",
-        "round_code": "QF",
-        "round_label": null,
-        "scheduled_time": "2027-01-01T08:00:00Z",
-        "score": {
-          "accepted_at": "2027-01-01T08:19:28.445156Z",
-          "age_seconds": 37,
+          "accepted_at": "2027-01-01T17:24:46.756100Z",
+          "age_seconds": 31,
           "changing_sources_count": 1,
           "corroborated": true,
           "corroborated_age_seconds": 4,
           "deciding_match_tiebreak_next": false,
           "deciding_set": {
-            "basis": "inferred",
+            "basis": "default",
             "rule": "full_set"
           },
           "games": [
@@ -1105,7 +1137,7 @@
               1
             ],
             [
-              1
+              3
             ]
           ],
           "is_tiebreak": false,
@@ -1113,166 +1145,35 @@
           "origin": "observed",
           "points": [
             "0",
-            "30"
+            "0"
           ],
-          "received_at": "2027-01-01T08:19:28.250976Z",
-          "sequence": 13,
-          "server": 1,
-          "sets": [
-            0,
-            0
-          ],
-          "sources_count": 2,
-          "stale": false,
-          "timestamp": "2027-01-01T08:19:28.445152Z"
-        },
-        "status": "live",
-        "surface": "hard",
-        "tier": "itf_w35",
-        "tier_source": "name",
-        "tour": "itf",
-        "tournament": "W35 Pune 2",
-        "tournament_id": "15628",
-        "updated_at": "2027-01-01T08:14:27.863841Z"
-      },
-      {
-        "court": null,
-        "created_at": "2027-01-01T08:14:25.315338Z",
-        "draw": "singles",
-        "event_status": null,
-        "event_status_updated_at": null,
-        "format": "BO3",
-        "gender": "men",
-        "has_analysis": false,
-        "has_market": false,
-        "id": 235911,
-        "indoor": null,
-        "is_doubles": false,
-        "is_qualifying": null,
-        "live_at": "2027-01-01T08:14:25.312876Z",
-        "outcome": null,
-        "players": {
-          "p1": {
-            "archive_player_id": 211545,
-            "backhand": null,
-            "birthday": "1996-09-05",
-            "country": "jpn",
-            "data_completeness": {
-              "known": 3,
-              "missing": [
-                "backhand",
-                "hand"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 5871,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 8,
-              "rank": 770,
-              "rank_date": "2026-12-28",
-              "system": "itf_mt"
-            },
-            "name": "Seiya Nakanishi",
-            "ranking": 2205,
-            "ranking_checked_at": "2027-01-01T05:42:26.564058Z",
-            "ranking_movement": "up",
-            "ranking_points": 1,
-            "ranking_status": "ranked",
-            "tour": "atp"
-          },
-          "p2": {
-            "archive_player_id": null,
-            "backhand": null,
-            "birthday": "2008-09-12",
-            "country": "jpn",
-            "data_completeness": {
-              "known": 2,
-              "missing": [
-                "backhand",
-                "hand",
-                "ranking"
-              ],
-              "of": 5
-            },
-            "hand": null,
-            "id": 30489,
-            "is_doubles_team": false,
-            "itf_ranking": {
-              "points": 128,
-              "rank": 712,
-              "rank_date": "2026-12-28",
-              "system": "itf_jt"
-            },
-            "name": "Kanata Ozaki",
-            "ranking": null,
-            "ranking_checked_at": "2026-12-31T04:47:31.209508Z",
-            "ranking_movement": null,
-            "ranking_points": null,
-            "ranking_status": "unranked",
-            "tour": "atp"
-          }
-        },
-        "result_restated_at": null,
-        "result_version": 1,
-        "round": null,
-        "round_code": null,
-        "round_label": null,
-        "scheduled_time": "2027-01-01T08:00:00Z",
-        "score": {
-          "accepted_at": "2027-01-01T08:19:50.336135Z",
-          "age_seconds": 16,
-          "changing_sources_count": 1,
-          "corroborated": true,
-          "corroborated_age_seconds": 0,
-          "deciding_match_tiebreak_next": false,
-          "deciding_set": {
-            "basis": "default",
-            "rule": "full_set"
-          },
-          "games": [
-            [
-              0
-            ],
-            [
-              0
-            ]
-          ],
-          "is_tiebreak": false,
-          "observed_age_seconds": 0,
-          "origin": "observed",
-          "points": [
-            "AD",
-            "40"
-          ],
-          "received_at": "2027-01-01T08:19:50.210018Z",
-          "sequence": 11,
+          "received_at": "2027-01-01T17:24:46.602433Z",
+          "sequence": 14,
           "server": 2,
           "sets": [
             0,
             0
           ],
-          "sources_count": 2,
+          "sources_count": 3,
           "stale": false,
-          "timestamp": "2027-01-01T08:19:58.761668Z"
+          "timestamp": "2027-01-01T17:25:11.775914Z"
         },
         "status": "live",
         "surface": null,
         "tier": "utr",
         "tier_source": "name",
         "tour": null,
-        "tournament": "UTR PTT Saitama Men 01, Group A",
+        "tournament": "UTR PTT Philadelphia Men 01 Event 1, Group B",
         "tournament_id": null,
-        "updated_at": "2027-01-01T08:14:25.319750Z"
+        "updated_at": "2027-01-01T17:15:10.295364Z"
       }
     ],
     "meta": {
-      "count": 10,
+      "count": 9,
       "has_more": false,
       "limit": 200,
       "offset": 0,
-      "total": 10
+      "total": 9
     }
   }
 }
